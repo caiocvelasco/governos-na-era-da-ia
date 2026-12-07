@@ -1,6 +1,14 @@
 ---
 title: "Protótipo: assistente de gestão municipal"
 ---
+
+
+::: {.journey}
+<div class="journey-label">Percurso da proposta · etapa 3 de 3</div>
+<nav class="journey-steps" aria-label="Etapas da proposta"><a href="gestao.html" class="journey-step"><span class="step-number">1</span><span>Modelo de gestão</span></a><span class="step-arrow" aria-hidden="true">→</span><a href="aplicacoes-ia.html" class="journey-step"><span class="step-number">2</span><span>Aplicações de IA</span></a><span class="step-arrow" aria-hidden="true">→</span><a href="prototipo.html" class="journey-step current" aria-current="page"><span class="step-number">3</span><span>Protótipo</span></a></nav>
+<div class="journey-controls"><a href="aplicacoes-ia.html">← Aplicações de IA</a><a href="index.html">Voltar ao início →</a></div>
+:::
+
 ::: {.eyebrow}
 DEMONSTRAÇÃO · QUATRO RELATOS FICTÍCIOS
 :::
@@ -55,3 +63,11 @@ A revisão dos quatro resultados identificou os principais sinais e não apresen
 Próximo teste: relatos inéditos, sintéticos e ambíguos, classificação humana prévia, comparação com e sem IA, tempo incluindo revisão, omissões, afirmações sem suporte e concordância. Avançar somente se houver economia de tempo sem perda relevante de qualidade ou erros críticos não detectados.
 
 **Uso de IA:** ChatGPT apoiou estruturação, redação, geração do protótipo e análise dos relatos. As decisões e resultados devem ser revisados pelo candidato antes da entrega.
+
+
+::: {.journey}
+<div class="journey-label">Percurso da proposta · etapa 3 de 3</div>
+<nav class="journey-steps" aria-label="Etapas da proposta"><a href="gestao.html" class="journey-step"><span class="step-number">1</span><span>Modelo de gestão</span></a><span class="step-arrow" aria-hidden="true">→</span><a href="aplicacoes-ia.html" class="journey-step"><span class="step-number">2</span><span>Aplicações de IA</span></a><span class="step-arrow" aria-hidden="true">→</span><a href="prototipo.html" class="journey-step current" aria-current="page"><span class="step-number">3</span><span>Protótipo</span></a></nav>
+<div class="journey-controls"><a href="aplicacoes-ia.html">← Aplicações de IA</a><a href="index.html">Voltar ao início →</a></div>
+:::
+
