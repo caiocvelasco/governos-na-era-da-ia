@@ -1,5 +1,9 @@
 ---
 title: "Modelo de gestão e engajamento"
+toc: true
+toc-location: left
+toc-depth: 2
+toc-title: "Percurso da metodologia"
 ---
 
 ::: {.journey}
@@ -9,12 +13,10 @@ title: "Modelo de gestão e engajamento"
 :::
 
 ::: {.eyebrow}
-PARTE 1 · PESSOAS, INCENTIVOS E GESTÃO
+PARTE 1 · MODELO DE GESTÃO
 :::
 
-## Entendendo o programa
-
-O programa já está em andamento. O facilitador acompanha 30 municípios, com apoio da coordenação. Em cada município, dez lideranças participam das capacitações e cada uma deve capacitar outras nove pessoas. São 100 participantes por município, incluindo as lideranças.
+O programa acompanha 30 municípios em uma jornada de 30 horas semanais. Em cada prefeitura, dez lideranças participam das capacitações e cada uma capacita outras nove pessoas. São 3.000 participantes ao todo.
 
 <div class="program-flow" role="img" aria-label="Coordenação apoia o facilitador, que acompanha 30 municípios. Em cada município, dez lideranças capacitam outros 90 participantes.">
 <div class="program-node">Coordenação do programa</div>
@@ -31,87 +33,63 @@ O programa já está em andamento. O facilitador acompanha 30 municípios, com a
 </div>
 </div>
 
-O desafio é manter a proximidade com as equipes sem depender do acompanhamento individual de 3.000 pessoas. Para isso, proponho fortalecer a atuação local, criar incentivos ao engajamento e organizar a informação para orientar as intervenções.
 
-## Os quatro pilares
+
+Para manter a proximidade nessa escala, proponho quatro pilares:
 
 <div class="pillar-grid compact-pillars">
-<a class="pillar" href="#pessoas"><small>01</small><h3>Pessoas</h3><p>Descentralizar a execução.</p></a>
-<a class="pillar" href="#incentivos"><small>02</small><h3>Incentivos</h3><p>Estimular o engajamento.</p></a>
-<a class="pillar" href="#gestao"><small>03</small><h3>Gestão</h3><p>Centralizar e priorizar.</p></a>
-<a class="pillar" href="aplicacoes-ia.html"><small>04</small><h3>IA</h3><p>Ampliar a capacidade de análise.</p></a>
+<div class="pillar"><a href="#pessoas"><span class="pillar-num">01</span><strong>Pessoas</strong><span>Descentralizar a execução.</span></a></div>
+<div class="pillar"><a href="#incentivos"><span class="pillar-num">02</span><strong>Incentivos</strong><span>Estimular o engajamento.</span></a></div>
+<div class="pillar"><a href="#gestao"><span class="pillar-num">03</span><strong>Gestão</strong><span>Centralizar e priorizar.</span></a></div>
+<div class="pillar"><a href="#ia"><span class="pillar-num">04</span><strong>Inteligência artificial</strong><span>Ampliar a capacidade de análise.</span></a></div>
 </div>
 
-## Como tudo se conecta
+## Visão geral {#visao-geral}
 
-A plataforma existente acompanha avanço e conclusão das capacitações. Os dois painéis são **visualizações propostas**, não funcionalidades confirmadas dessa plataforma. Sempre que possível, aproveitaria a infraestrutura já disponível.
+<div class="method-flow" aria-label="Sequência de apresentação da metodologia">
+<a class="method-node" href="#pessoas"><strong>Pessoas</strong><span>Embaixadores e encontros</span></a><div class="method-arrow" aria-hidden="true">↓</div>
+<a class="method-node" href="#incentivos"><strong>Incentivos</strong><span>Metas, reconhecimento e gamificação</span></a><div class="method-arrow" aria-hidden="true">↓</div>
+<a class="method-node" href="#engajamento"><strong>Painel de engajamento</strong><span>Progresso e conquistas compartilhadas</span></a><div class="method-arrow" aria-hidden="true">↓</div>
+<a class="method-node" href="#gestao"><strong>Centralização</strong><span>Plataforma existente + formulário semanal</span></a><div class="method-arrow" aria-hidden="true">↓</div>
+<a class="method-node" href="#painel-gestao"><strong>Painel de gestão</strong><span>Indicadores e relatos para uso restrito</span></a><div class="method-arrow" aria-hidden="true">↓</div>
+<a class="method-node" href="#decisao"><strong>Decisão e ação</strong><span>Gestão por exceção, intervenção e acompanhamento</span></a><div class="method-arrow" aria-hidden="true">↓</div>
+<a class="method-node" href="#ia"><strong>IA como apoio</strong><span>Estruturar relatos antes da decisão humana</span></a>
+</div>
 
-```{mermaid}
-flowchart TD
- P[Pessoas: embaixadores e encontros] --> I[Incentivos: metas e reconhecimento]
- P --> R[Formulário semanal: relatos]
- Q[Plataforma existente: avanço e conclusão] --> B[Base centralizada proposta]
- R --> B
- I --> B
- B --> E[Painel de engajamento: progresso e conquistas validadas]
- B --> G[Painel de gestão: indicadores e relatos]
- R -. IA proposta: estrutura relatos .-> G
- G --> D[Facilitador: gestão por exceção]
- D --> A[Intervenção e acompanhamento]
- A -. Novo ciclo .-> P
-```
+A sequência apresenta a metodologia, não uma cadeia técnica de dados. Os dois painéis usam a mesma base proposta; a IA apoia a análise **antes** da decisão humana, e os resultados das intervenções alimentam o próximo ciclo.
 
-<div class="method-rail" aria-label="Percurso da metodologia"><strong>Metodologia</strong><a href="#pessoas">01 · Pessoas</a><a href="#incentivos">02 · Incentivos</a><a href="#gestao">03 · Gestão</a><a href="#operacao">Decisão e ação</a><a href="aplicacoes-ia.html">04 · IA →</a></div>
-
-## Pilar 1 — Pessoas: descentralizar a execução {#pessoas}
+## 1. Pessoas {#pessoas}
 
 ::: {.eyebrow}
-QUESTÃO 1 · ACOMPANHAMENTO DA CARTEIRA
+QUESTÃO 1 · ACOMPANHAMENTO
 :::
 
-**Por que uma rede de embaixadores?** Colegas que conhecem a realidade local podem ajudar a aproximar a capacitação das tarefas cotidianas. Proponho convidar uma das dez lideranças de cada município, considerando iniciativa, confiança dos colegas e disponibilidade, para atuar voluntariamente como embaixador, com apoio do ponto focal.
+Convidaria uma das dez lideranças de cada município para atuar voluntariamente como **embaixador**, considerando iniciativa, confiança dos colegas e disponibilidade. O embaixador aproxima a capacitação da realidade local, identifica dificuldades e compartilha experiências. O ponto focal mantém a articulação institucional; todas as dez lideranças continuam responsáveis pela multiplicação.
 
-O embaixador conecta colegas, compartilha experiências, identifica obstáculos e registra necessidades de apoio. O ponto focal mantém a articulação institucional. As dez lideranças continuam responsáveis pela multiplicação: não se cria uma nova hierarquia nem se transfere toda a carga ao embaixador.
+A rede precisa de encontros recorrentes para funcionar. Assim, manteria uma rotina leve, integrada ao calendário existente:
 
-A proposta se inspira na formação de [agentes multiplicadores da Enap](https://suap.enap.gov.br/vitrine/curso/2503/) e na troca de experiências da [Rede TEIA](https://www.enap.gov.br/inovacao/liia/o-que-fazemos/liia-rede-de-inovacao-em-inteligencia-artificial-para-governo/).
-
-### Manter a proximidade: encontros e comunidade de prática
-
-A rede de embaixadores precisa de espaços recorrentes para criar vínculos e trocar experiências. Os encontros são o mecanismo humano do Pilar 1; os incentivos do Pilar 2 aproveitam esses mesmos espaços. Proponho uma rotina leve, articulada com o calendário existente:
-
-| Encontro | Frequência proposta | Objetivo |
+| Encontro | Frequência | Finalidade |
 |---|---|---|
-| Comunidade de embaixadores | Quinzenal · 45 min | Reunir os 30 embaixadores para trocar experiências, apresentar práticas e discutir dificuldades comuns. |
-| Plantão de dúvidas | Semanal · 1h | Apoio aberto às lideranças, sem exigir presença de todas. |
-| Reuniões direcionadas | Conforme necessidade | Escutar equipes, remover obstáculos e pactuar próximos passos. |
-| Alinhamento com a coordenação | Semanal · 30 min | Discutir impedimentos institucionais e decisões que exigem apoio. |
+| Comunidade de embaixadores | Quinzenal · 45 min | Trocar experiências e boas práticas |
+| Plantão de dúvidas | Semanal · 1h | Apoiar as lideranças |
+| Reuniões direcionadas | Conforme necessidade | Resolver obstáculos locais |
+| Coordenação | Semanal · 30 min | Alinhar decisões institucionais |
 
-A comunidade de embaixadores funciona como uma comunidade de prática: um espaço recorrente de aprendizagem entre colegas. O encontro deve produzir encaminhamentos úteis, não mais burocracia. As frequências são propostas iniciais, ajustáveis conforme a adesão e o calendário do programa.
+Referências: [Agentes multiplicadores da Enap](https://suap.enap.gov.br/vitrine/curso/2503/) e [Rede TEIA](https://www.enap.gov.br/inovacao/liia/o-que-fazemos/liia-rede-de-inovacao-em-inteligencia-artificial-para-governo/).
 
-## Pilar 2 — Incentivos: estimular o engajamento {#incentivos}
+## 2. Incentivos {#incentivos}
 
 ::: {.eyebrow}
 QUESTÕES 3 E 5 · BOAS PRÁTICAS E GAMIFICAÇÃO
 :::
 
-Uma rede local só funciona se as pessoas tiverem condições e motivação para participar. Além de pactuar tempo para as atividades com as chefias, proponho reconhecer comportamentos que contribuam para os objetivos do programa.
+Para estimular a participação, pactuaria metas e desafios quinzenais adequados à realidade de cada equipe. Reconheceria evolução, multiplicação, aplicações práticas e colaboração nos encontros e em um painel compartilhado, sem ranking punitivo. A gamificação é inspirada na [meta-análise de Sailer e Homner (2020)](https://doi.org/10.1007/s10648-019-09498-w).
 
-A gamificação seria cooperativa: reconhecer evolução frente às próprias metas, multiplicação, aplicação prática e colaboração, sem ranking público punitivo. A [meta-análise de Sailer e Homner (2020)](https://doi.org/10.1007/s10648-019-09498-w) indica que os efeitos dependem do desenho e do contexto.
+**Exemplo: Cedro.** Investigaria com a servidora a tarefa, a ferramenta, os benefícios e os riscos da experiência relatada. Se validada, convidaria a equipe para apresentá-la na comunidade de embaixadores e compartilhar um roteiro adaptável aos demais municípios.
 
-### Como os incentivos funcionariam na prática?
+### Painel de engajamento {#engajamento}
 
-No início de cada quinzena, o facilitador e os embaixadores pactuam um desafio e metas adequadas a cada equipe. Os avanços são registrados na plataforma ou no formulário semanal, validados pelo facilitador e reconhecidos no encontro quinzenal. Um painel compartilhado permite acompanhar a evolução entre encontros.
-
-| Incentivo | Como e onde |
-|---|---|
-| Reconhecimento | Destacar progresso frente às próprias metas no painel e no encontro quinzenal. |
-| Protagonismo | Convidar servidores a apresentar experiências na comunidade de prática. |
-| Gamificação | Publicar desafios quinzenais e marcos de progresso no painel compartilhado. |
-| Colaboração | Reconhecer apoio entre municípios durante os encontros coletivos. |
-
-**Cedro como oportunidade de aprendizagem.** Entrevistaria a servidora, com consentimento, para conhecer a tarefa, a ferramenta, os benefícios e os riscos. Se a experiência for validada, convidaria a equipe para uma demonstração breve e disponibilizaria um roteiro adaptável aos outros municípios. Acompanharia sua adoção, sem presumir que a mesma prática funcione em todos.
-
-O painel de engajamento seria o espaço digital para dar visibilidade a iniciativas como a de Cedro, reconhecer conquistas e acompanhar desafios coletivos.
+O painel dá visibilidade a experiências como a de Cedro, acompanha os desafios e reconhece conquistas.
 
 <div class="dashboard-example">
 <div class="dashboard-heading"><strong>Painel de engajamento</strong><span>Compartilhado com as equipes</span></div>
@@ -124,26 +102,22 @@ O painel de engajamento seria o espaço digital para dar visibilidade a iniciati
 <p class="dashboard-note">Indicadores inteiramente fictícios para ilustrar a proposta. Sem exposição de dificuldades individuais ou ranking público.</p>
 </div>
 
-### Como avaliar a efetividade dos incentivos?
+**Avaliação:** acompanhar participação, conclusão, metas, alcance da multiplicação e qualidade, considerando o contexto e a carga de trabalho. Se viável, introduzir os incentivos em fases; uma comparação simples antes/depois não demonstra causalidade.
 
-Para avaliar os incentivos, observaria participação, conclusão, cumprimento das metas e alcance da multiplicação, além da carga de trabalho e da qualidade das atividades. Compararia a evolução por contexto e, se viável, introduziria a estratégia em fases. Um simples antes/depois não demonstra causalidade.
-
-## Pilar 3 — Gestão: centralizar a informação {#gestao}
+## 3. Gestão {#gestao}
 
 ::: {.eyebrow}
-QUESTÕES 1 E 2 · ACOMPANHAMENTO E PRIORIZAÇÃO
+QUESTÕES 1 E 2 · MONITORAMENTO E PRIORIZAÇÃO
 :::
 
-Com a execução descentralizada, o facilitador precisa saber o que acontece em cada município. Proponho reunir duas fontes de informação em uma base única de acompanhamento.
+Para acompanhar a execução descentralizada, reuniria duas fontes em uma base única:
 
-<div class="pillar-grid">
-<div class="pillar"><small>FONTE 1 · EXISTENTE</small><h3>Dados quantitativos</h3><p>Avanço e conclusão das capacitações. Presença e alcance da multiplicação, se disponíveis ou coletados de forma complementar.</p></div>
-<div class="pillar"><small>FONTE 2 · PROPOSTA</small><h3>Relatos qualitativos</h3><p>Um breve registro semanal do embaixador sobre dificuldades, experiências positivas e necessidades de apoio.</p></div>
-</div>
+- **Plataforma existente:** avanço e conclusão das capacitações; presença e multiplicação, se disponíveis.
+- **Formulário semanal proposto:** relato do embaixador sobre andamento, dificuldades, experiências e apoio necessário (cerca de três minutos).
 
-### Como receber os relatos?
+Utilizaria a própria plataforma, caso comporte o formulário, ou uma ferramenta institucional autorizada. Os dois painéis são propostas complementares, não funcionalidades confirmadas da plataforma atual.
 
-Utilizaria um formulário digital simples, preferencialmente na plataforma existente, se ela oferecer essa funcionalidade, ou em uma ferramenta institucional autorizada, como Microsoft Forms ou Google Forms. A meta inicial é cerca de três minutos por semana, a ser ajustada com as equipes.
+<details class="form-details"><summary>Ver exemplo do formulário semanal</summary>
 
 <div class="weekly-form">
 <strong>Acompanhamento semanal</strong>
@@ -160,11 +134,11 @@ Utilizaria um formulário digital simples, preferencialmente na plataforma exist
 <textarea id="weekly-support" rows="2" placeholder="Descreva brevemente"></textarea>
 </div>
 
-A base consolidada reuniria os indicadores, os relatos, as metas pactuadas e o histórico de ações, com responsável e prazo. Informações ausentes seriam sinalizadas para verificação, nunca tratadas como desempenho zero.
+</details>
 
-### Uma base de informações, dois públicos
+### Painel de gestão {#painel-gestao}
 
-O painel de engajamento apresentado acima motiva as equipes. Já o painel de gestão é uma visão restrita ao facilitador e à coordenação autorizada: contém dificuldades, alertas e encaminhamentos necessários para apoiar cada município.
+Enquanto o painel de engajamento motiva as equipes, o painel de gestão reúne indicadores, relatos, metas e encaminhamentos para o facilitador e a coordenação autorizada. Informações ausentes geram verificação, não nota zero. São duas visões da mesma base, com permissões distintas, para evitar expor dificuldades internas.
 
 <div class="dashboard-example">
 <div class="dashboard-heading"><strong>Painel de gestão</strong><span>Acesso restrito proposto</span></div>
@@ -173,66 +147,28 @@ O painel de engajamento apresentado acima motiva as equipes. Já o painel de ges
 <p class="dashboard-note">Demonstração baseada nos quatro casos fictícios do enunciado; os outros 26 não têm dados disponíveis. O site público não implementa autenticação.</p>
 </div>
 
-| | Painel de gestão | Painel de engajamento |
-|---|---|---|
-| Público | Facilitador e coordenação autorizada | Equipes municipais |
-| Finalidade | Diagnosticar e intervir | Motivar e reconhecer |
-| Informação | Relatos, dificuldades e ações | Metas, progresso agregado e conquistas autorizadas |
-| IA | Apoia a análise de relatos | Não é necessária |
+### Decisão e ação {#decisao}
 
-Não são dois sistemas: são duas visualizações da mesma base, com permissões distintas. Expor dificuldades de Aurora, por exemplo, poderia gerar constrangimento e desestimular relatos honestos. A separação protege a confiança e favorece o alinhamento de incentivos.
-
-### Da informação à gestão por exceção
-
-Com essa visão centralizada, posso acompanhar todos os municípios sem dedicar o mesmo tempo a cada um. A **gestão por exceção** consiste em delegar a execução dentro de limites acordados e intervir quando surgem desvios ou obstáculos que exigem apoio. A proposta adapta um princípio do <span class="source-tip"><a href="https://prince2.wiki/principles/manage-by-exception/">PRINCE2</a><span class="source-tooltip">Referência de gestão de projetos: delegar autoridade dentro de tolerâncias acordadas e escalonar desvios. Não é uma metodologia exigida pela RIL.</span></span> à realidade municipal.
-
-Alertas iniciais incluem ausência de ponto focal, encontro não confirmado, queda de participação e atraso em relação às metas pactuadas. Os critérios seriam revisados com as equipes; o alerta orienta a conversa, não substitui o diagnóstico humano.
-
-## A metodologia na prática {#operacao}
-
-::: {.eyebrow}
-QUESTÕES 1, 2 E 4 · TEMPO, PRIORIDADES E INTERVENÇÕES
-:::
-
-### Como distribuir as 30 horas semanais?
-
-O enunciado pede explicar como organizar o acompanhamento dentro de 30 horas semanais; não exige uma tabela de horas. Esta distribuição ilustrativa demonstra a viabilidade operacional do método, reservando tempo para monitoramento e intervenções:
-
-| Atividade semanal | Horas |
-|---|---:|
-| Revisão dos 30 municípios e atualização do painel | 6 |
-| Intervenções prioritárias, incluindo reuniões direcionadas | 12 |
-| Contatos em rodízio e plantão semanal (1h) | 6 |
-| Boas práticas, incentivos e encontro quinzenal (45 min) | 3 |
-| Coordenação (30 min de alinhamento semanal) e contingências | 3 |
-| **Total** | **30** |
-
-A distribuição seria flexível conforme os alertas e a evolução das equipes.
-
-### Onde intervir primeiro?
-
-Aplicando os critérios de gestão por exceção aos quatro casos fictícios do enunciado:
+Com os dados centralizados, adotaria a **gestão por exceção**, inspirada no princípio do [PRINCE2](https://prince2.wiki/principles/manage-by-exception/): delegar dentro de limites pactuados e intervir diante de desvios. Ausência de ponto focal, queda de participação e atraso nas metas são alertas para diagnóstico humano.
 
 <div class="priority-grid">
-<div class="priority critical"><strong>1 · Dourado (SP)</strong><p>Sem ponto focal e sem encontro confirmado. Acionar imediatamente a coordenação e solicitar responsável interino à prefeitura.</p></div>
-<div class="priority attention"><strong>2 · Aurora (SC)</strong><p>Queda de participação: apenas quatro das dez lideranças compareceram. Escutar a equipe e pactuar uma retomada viável.</p></div>
-<div class="priority attention"><strong>3 · Boa Vista (RR)</strong><p>Multiplicação ainda não ocorreu. Demonstrar utilidade em tarefas reais e pactuar a primeira rodada de capacitação dos colegas.</p></div>
-<div class="priority positive"><strong>4 · Cedro (CE)</strong><p>Avanço e experiência promissora. Investigar e validar a prática para compartilhar com a rede.</p></div>
+<div class="priority critical"><strong>1 · Dourado</strong><p>Restabelecer articulação: acionar a coordenação imediatamente, solicitar ponto focal interino e confirmar encontro.</p></div>
+<div class="priority attention"><strong>2 · Aurora</strong><p>Recuperar participação: escutar a equipe, compreender a sobrecarga e pactuar retomada.</p></div>
+<div class="priority attention"><strong>3 · Boa Vista</strong><p>Destravar multiplicação: demonstrar utilidade em tarefas reais e pactuar a primeira sessão.</p></div>
+<div class="priority positive"><strong>4 · Cedro</strong><p>Investigar a experiência promissora e compartilhar a prática após validação.</p></div>
 </div>
 
-Os outros 26 municípios continuam sob revisão semanal, com contatos em rodízio e antecipação de apoio quando necessário. A ordem inicial prioriza a continuidade institucional, depois o engajamento e a multiplicação; Cedro permanece uma oportunidade ativa de aprendizagem.
+Priorizo a continuidade institucional, depois os obstáculos ao engajamento e à multiplicação. Os demais 26 municípios seguem em revisão semanal e contato em rodízio.
 
-### Como conduzir uma situação delicada?
+**Situação delicada — Aurora (questão 4).** Conversaria reservadamente, sem culpabilizar: “O que está tornando o programa difícil de encaixar na rotina?”. Pactuaria um passo viável, responsável e prazo; revisaria a evolução na semana seguinte. Escalaria impedimentos institucionais, riscos ou impasses à coordenação, levando evidências, tentativas, alternativas e o apoio necessário.
 
-Em Aurora, começaria com uma conversa reservada, sem culpabilizar a equipe: “O que está tornando o programa difícil de encaixar na rotina?”. Ouviria as lideranças, buscaria uma tarefa em que a IA possa ajudar e pactuaria um próximo passo pequeno, com responsável e prazo. Na semana seguinte, verificaria a evolução e as dificuldades persistentes.
+**Viabilidade nas 30 horas semanais.** Uma divisão inicial e flexível: 6h de monitoramento, 12h de intervenções, 6h de contatos e plantão, 3h de boas práticas e encontros quinzenais, 3h de coordenação e contingências.
 
-Envolveria a coordenação imediatamente em Dourado e também diante de impedimentos institucionais, riscos de dados ou impasses que não possam ser resolvidos localmente. Levaria evidências, ações já tentadas, alternativas e a decisão ou apoio necessários.
+## 4. IA: ampliar a capacidade de análise {#ia}
 
-## Do acompanhamento à inteligência artificial
+O painel de gestão centraliza indicadores e relatos, mas não elimina a leitura e interpretação semanal de 30 textos. Um LLM pode extrair obstáculos, oportunidades e sugestões para apoiar a triagem. Ele complementa o painel de gestão; não é necessário para a gamificação e não decide pelo facilitador.
 
-O painel de gestão já permite acompanhar indicadores e consultar relatos sem IA. Mas centralizar textos não resolve o esforço de lê-los, sintetizá-los e identificar padrões semanalmente. Esse é o problema específico que motiva a aplicação de um LLM: estruturar relatos qualitativos para apoiar o painel, sem substituir a plataforma existente nem automatizar decisões.
-
-É aqui que entra o quarto pilar: utilizar IA para ampliar a capacidade de análise do facilitador, preservando a decisão humana. A tecnologia não substitui a proximidade humana: busca liberar tempo para as interações em que a presença do facilitador gera valor.
+A tecnologia busca liberar tempo para a interação humana. Na [próxima etapa](aplicacoes-ia.html), apresento as duas oportunidades de IA e a escolha do protótipo.
 
 ::: {.journey}
 <div class="journey-label">Percurso da proposta · etapa 1 de 3</div>
