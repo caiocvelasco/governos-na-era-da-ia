@@ -75,6 +75,28 @@ Uma rede local só funciona se as pessoas tiverem condições e motivação para
 
 A gamificação seria cooperativa, com marcos de progresso e reconhecimento coletivo a cada ciclo, sem ranking público punitivo. A [meta-análise de Sailer e Homner (2020)](https://doi.org/10.1007/s10648-019-09498-w) oferece evidência sobre gamificação na aprendizagem, mas seus efeitos dependem do contexto e do desenho.
 
+### Como os incentivos funcionariam na prática?
+
+No início de cada quinzena, o facilitador e os embaixadores pactuam um desafio e metas adequadas a cada equipe. Os avanços são registrados na plataforma ou no formulário semanal, validados pelo facilitador e reconhecidos no encontro quinzenal. Um painel compartilhado permite acompanhar a evolução entre encontros.
+
+| Incentivo | Como e onde |
+|---|---|
+| Reconhecimento | Destacar progresso frente às próprias metas no painel e no encontro quinzenal. |
+| Protagonismo | Convidar servidores a apresentar experiências na comunidade de prática. |
+| Gamificação | Publicar desafios quinzenais e marcos de progresso no painel compartilhado. |
+| Colaboração | Reconhecer apoio entre municípios durante os encontros coletivos. |
+
+<div class="dashboard-example">
+<div class="dashboard-heading"><strong>Painel de engajamento</strong><span>Compartilhado com as equipes</span></div>
+<div class="challenge"><small>DESAFIO DA QUINZENA</small><h3>Da teoria à prática</h3><p>Identificar uma tarefa cotidiana em que a IA possa ajudar e compartilhar o aprendizado com os colegas.</p></div>
+<h4>Progresso coletivo</h4>
+<div class="progress-item"><div><span>Municípios que realizaram o desafio</span><strong>18/30</strong></div><progress value="18" max="30">18/30</progress></div>
+<div class="progress-item"><div><span>Municípios que compartilharam experiências</span><strong>12/30</strong></div><progress value="12" max="30">12/30</progress></div>
+<div class="progress-item"><div><span>Municípios que apoiaram outras equipes</span><strong>8/30</strong></div><progress value="8" max="30">8/30</progress></div>
+<div class="recognition"><strong>Reconhecimento da quinzena · Cedro</strong><p>Exemplo hipotético: apresentação de uma prática de IA após validação e autorização da equipe.</p></div>
+<p class="dashboard-note">Indicadores inteiramente fictícios para ilustrar a proposta. Sem exposição de dificuldades individuais ou ranking público.</p>
+</div>
+
 **Cedro como oportunidade de aprendizagem.** Entrevistaria a servidora, com consentimento, para conhecer a tarefa, a ferramenta, os benefícios e os riscos. Se a experiência for validada, convidaria a equipe para uma demonstração breve e disponibilizaria um roteiro adaptável aos outros municípios. Acompanharia sua adoção, sem presumir que a mesma prática funcione em todos.
 
 Para avaliar os incentivos, observaria participação, conclusão, cumprimento das metas e alcance da multiplicação, além da carga de trabalho e da qualidade das atividades. Compararia a evolução por contexto e, se viável, introduziria a estratégia em fases. Um simples antes/depois não demonstra causalidade.
@@ -112,6 +134,26 @@ Utilizaria um formulário digital simples, preferencialmente na plataforma exist
 </div>
 
 A base consolidada reuniria os indicadores, os relatos, as metas pactuadas e o histórico de ações, com responsável e prazo. Informações ausentes seriam sinalizadas para verificação, nunca tratadas como desempenho zero.
+
+### Uma base de informações, dois públicos
+
+O painel de engajamento apresentado acima motiva as equipes. Já o painel de gestão é uma visão restrita ao facilitador e à coordenação autorizada: contém dificuldades, alertas e encaminhamentos necessários para apoiar cada município.
+
+<div class="dashboard-example">
+<div class="dashboard-heading"><strong>Painel de gestão</strong><span>Acesso restrito proposto</span></div>
+<div class="metric-grid"><div class="metric"><strong>30</strong><span>Municípios</span></div><div class="metric"><strong>3</strong><span>Casos de dificuldade conhecidos</span></div><div class="metric"><strong>1</strong><span>Boa prática potencial</span></div></div>
+<table class="dashboard-table"><thead><tr><th>Município</th><th>Sinal identificado</th><th>Próximo passo</th></tr></thead><tbody><tr><td>Dourado</td><td>Sem ponto focal</td><td>Acionar coordenação</td></tr><tr><td>Aurora</td><td>Sobrecarga</td><td>Reunião individual</td></tr><tr><td>Boa Vista</td><td>Baixa mobilização</td><td>Demonstrar utilidade</td></tr><tr><td>Cedro</td><td>Experiência positiva</td><td>Investigar e validar</td></tr></tbody></table>
+<p class="dashboard-note">Demonstração baseada nos quatro casos fictícios do enunciado; os outros 26 não têm dados disponíveis. O site público não implementa autenticação.</p>
+</div>
+
+| | Painel de gestão | Painel de engajamento |
+|---|---|---|
+| Público | Facilitador e coordenação autorizada | Equipes municipais |
+| Finalidade | Diagnosticar e intervir | Motivar e reconhecer |
+| Informação | Relatos, dificuldades e ações | Metas, progresso agregado e conquistas autorizadas |
+| IA | Apoia a análise de relatos | Não é necessária |
+
+Não são dois sistemas: são duas visualizações da mesma base, com permissões distintas. Expor dificuldades de Aurora, por exemplo, poderia gerar constrangimento e desestimular relatos honestos. A separação protege a confiança e favorece o alinhamento de incentivos.
 
 ### Da informação à gestão por exceção
 
