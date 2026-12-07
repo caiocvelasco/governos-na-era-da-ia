@@ -7,7 +7,11 @@ ESTUDO DE CASO INDEPENDENTE · CAIO VELASCO
 :::
 
 ::: {.hero}
-Como acompanhar 3.000 pessoas sem perder a proximidade com as equipes? Uma proposta que combina liderança local, incentivos, gestão por exceção e IA responsável.
+**Como acompanhar 3.000 pessoas sem perder a proximidade com as equipes?**
+:::
+
+::: {.hero-solution}
+Uma proposta que combina liderança local, incentivos, gestão por exceção e IA responsável.
 :::
 
 ::: {.metric-grid}
@@ -27,6 +31,13 @@ Como acompanhar 3.000 pessoas sem perder a proximidade com as equipes? Uma propo
 
 ## Explore a proposta
 
-[Modelo de gestão](gestao.qmd){.btn .btn-primary} [Aplicações de IA](aplicacoes-ia.qmd){.btn .btn-outline-primary} [Ver protótipo](prototipo.qmd){.btn .btn-outline-primary}
+
+::: {.journey}
+<div class="journey-label">Percurso da proposta · siga as três etapas em ordem</div>
+<nav class="journey-steps" aria-label="Etapas da proposta"><a href="gestao.html" class="journey-step"><span class="step-number">1</span><span>Modelo de gestão</span></a><span class="step-arrow" aria-hidden="true">→</span><a href="aplicacoes-ia.html" class="journey-step"><span class="step-number">2</span><span>Aplicações de IA</span></a><span class="step-arrow" aria-hidden="true">→</span><a href="prototipo.html" class="journey-step"><span class="step-number">3</span><span>Protótipo</span></a></nav>
+
+:::
+
+
 
 Todos os casos e dados da demonstração são fictícios. Esta não é uma plataforma oficial da RIL.
