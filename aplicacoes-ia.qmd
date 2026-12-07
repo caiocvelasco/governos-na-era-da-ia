@@ -1,0 +1,31 @@
+---
+title: "Aplicações de IA"
+---
+## Problema concreto
+
+Área: gestão interna municipal. Suponho uma prefeitura que coordena programas de capacitação em diversas secretarias, com equipes descentralizadas e poucos profissionais para consolidar relatos. O caso dos 30 municípios é uma demonstração análoga desse problema.
+
+| Oportunidade | Benefício e viabilidade |
+|---|---|
+| Monitoramento inteligente | Extrair obstáculos e evidências de relatos livres, reduzindo leitura repetitiva. Pode ser testado sem integração. |
+| Disseminação inteligente | Organizar práticas validadas e sugerir adaptações para outras equipes. Depende de conhecer contexto e evidências das práticas. |
+
+Escolho monitoramento: informação já prevista no modelo de gestão, baixo custo de teste e possibilidade de revisar cada resultado. Não substitui a plataforma atual.
+
+## Fluxo proposto
+
+```{mermaid}
+flowchart TD
+ A[Plataforma existente: indicadores] --> C[Base centralizada]
+ B[Relatos semanais dos embaixadores] --> C
+ C --> D[LLM interpreta apenas relatos]
+ C --> E[Painel de acompanhamento]
+ D --> E
+ E --> F[Facilitador valida e decide]
+```
+
+## Antes de testar com a prefeitura
+
+Conhecer processo atual, volume e formatos dos relatos, possibilidade de exportar dados, papéis e permissões, regras de proteção de dados, ferramentas autorizadas e tempo gasto na triagem manual. Definir categorias e critérios com servidores; não enviar dados pessoais ou sigilosos a ferramentas não autorizadas.
+
+[Ver protótipo](prototipo.qmd)

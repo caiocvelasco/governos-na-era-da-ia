@@ -1,0 +1,19 @@
+---
+title: "Governos na Era da IA"
+subtitle: "Pessoas, incentivos e tecnologia"
+---
+Estudo de caso independente — Caio Velasco. Dados e situações fictícios.
+
+::: {.metrics}
+**30 municípios** · **3.000 participantes** · **30 horas semanais**
+:::
+
+## Uma estratégia integrada
+
+- **Pessoas:** rede de embaixadores locais, em articulação com os pontos focais.
+- **Incentivos:** reconhecer evolução, colaboração e aplicação prática.
+- **Tecnologia:** centralizar informações e usar IA para interpretar relatos.
+
+Descentralizar a execução, centralizar a informação e ampliar a capacidade humana.
+
+[Modelo de gestão](gestao.qmd) · [Aplicações de IA](aplicacoes-ia.qmd) · [Ver demonstração](prototipo.qmd)
