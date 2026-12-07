@@ -1,6 +1,14 @@
 ---
 title: "Modelo de gestão e engajamento"
 ---
+
+
+::: {.journey}
+<div class="journey-label">Percurso da proposta · etapa 1 de 3</div>
+<nav class="journey-steps" aria-label="Etapas da proposta"><a href="gestao.html" class="journey-step current" aria-current="page"><span class="step-number">1</span><span>Modelo de gestão</span></a><span class="step-arrow" aria-hidden="true">→</span><a href="aplicacoes-ia.html" class="journey-step"><span class="step-number">2</span><span>Aplicações de IA</span></a><span class="step-arrow" aria-hidden="true">→</span><a href="prototipo.html" class="journey-step"><span class="step-number">3</span><span>Protótipo</span></a></nav>
+<div class="journey-controls"><a href="index.html">← Início</a><a href="aplicacoes-ia.html">Próxima etapa: Aplicações de IA →</a></div>
+:::
+
 ::: {.eyebrow}
 PARTE 1 · PESSOAS, INCENTIVOS E GESTÃO
 :::
@@ -60,3 +68,11 @@ Ciclos quinzenais com metas ajustadas ao ponto de partida. Reconhecer evolução
 - [Sailer e Homner (2020) — The Gamification of Learning](https://doi.org/10.1007/s10648-019-09498-w): meta-análise de aprendizagem gamificada; efeitos variam conforme desenho e contexto, não garantem resultado municipal.
 - [PRINCE2 — Manage by exception](https://prince2.wiki/principles/manage-by-exception/): delegação com tolerâncias e escalonamento de desvios.
 - [RIL — descrição da vaga](https://redinnovacionlocal.org/espiritu-ril/novedades/vaga-pessoa-facilitadora-de-programa-governos-na-era-da-ia): aprendizagem entre pares, multiplicação e monitoramento. O embaixador é uma proposta minha, não uma função oficial do programa.
+
+
+::: {.journey}
+<div class="journey-label">Percurso da proposta · etapa 1 de 3</div>
+<nav class="journey-steps" aria-label="Etapas da proposta"><a href="gestao.html" class="journey-step current" aria-current="page"><span class="step-number">1</span><span>Modelo de gestão</span></a><span class="step-arrow" aria-hidden="true">→</span><a href="aplicacoes-ia.html" class="journey-step"><span class="step-number">2</span><span>Aplicações de IA</span></a><span class="step-arrow" aria-hidden="true">→</span><a href="prototipo.html" class="journey-step"><span class="step-number">3</span><span>Protótipo</span></a></nav>
+<div class="journey-controls"><a href="index.html">← Início</a><a href="aplicacoes-ia.html">Próxima etapa: Aplicações de IA →</a></div>
+:::
+
