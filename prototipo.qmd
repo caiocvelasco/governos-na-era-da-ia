@@ -1,6 +1,14 @@
 ---
 title: "Protótipo: assistente de gestão municipal"
 ---
+::: {.eyebrow}
+DEMONSTRAÇÃO · QUATRO RELATOS FICTÍCIOS
+:::
+
+::: {.metric-grid}
+<div class='metric'><strong>4</strong><span>Casos de teste</span></div><div class='metric'><strong>3</strong><span>Casos com dificuldades</span></div><div class='metric'><strong>1</strong><span>Experiência positiva</span></div>
+:::
+
 ## Experimento
 
 Objetivo: verificar se o ChatGPT consegue extrair obstáculos e oportunidades sem inventar fatos e sugerir ações verificáveis. Teste textual realizado nesta conversa, com quatro relatos fictícios adaptados do enunciado.
@@ -28,6 +36,17 @@ city.addEventListener("change",refresh);document.getElementById("show").addEvent
 </script>
 
 A interface reproduz resultados textuais gerados nesta sessão; não chama uma API em tempo real.
+
+## Painel consolidado
+
+| Município | Sinal identificado | Próximo passo |
+|---|---|---|
+| Dourado | Descontinuidade | Designar responsável |
+| Aurora | Sobrecarga | Escutar e pactuar retomada |
+| Boa Vista | Valor e tempo | Demonstrar aplicação |
+| Cedro | Boa prática emergente | Investigar e validar |
+
+Os demais 26 municípios não têm informações no enunciado.
 
 ## Avaliação crítica
 

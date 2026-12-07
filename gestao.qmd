@@ -1,9 +1,19 @@
 ---
 title: "Modelo de gestão e engajamento"
 ---
+::: {.eyebrow}
+PARTE 1 · PESSOAS, INCENTIVOS E GESTÃO
+:::
+
 ## 1. Acompanhamento da carteira
 
 Cada município tem 10 lideranças e 90 multiplicandos. Proponho convidar uma das lideranças, voluntariamente e com apoio do ponto focal, para atuar como embaixador; não é uma nova camada hierárquica. A função é conectar colegas, compartilhar práticas e registrar dificuldades em um relato semanal de três minutos. O ponto focal mantém a articulação institucional.
+
+**Gestão por exceção.** Acompanhar todos, delegar dentro de metas pactuadas e intervir quando houver desvios. É uma adaptação do princípio PRINCE2 de tolerâncias e escalonamento. Alertas iniciais: ausência de ponto focal, encontro não confirmado, queda de participação ou atraso frente à meta; revisar com cada equipe.
+
+::: {.flow-row}
+<div>Facilitador<br><small>30 municípios</small></div><span>→</span><div>Embaixador + ponto focal<br><small>articulação local</small></div><span>→</span><div>10 lideranças<br><small>90 colegas capacitados</small></div>
+:::
 
 Centralizaria avanço e conclusão das capacitações (plataforma existente), presença quando disponível, alcance da multiplicação, relato semanal, responsável, próxima ação e prazo. Ausência de informação gera alerta de verificação, não nota zero. Compararia tendência e metas pactuadas.
 
@@ -16,6 +26,11 @@ Centralizaria avanço e conclusão das capacitações (plataforma existente), pr
 | Coordenação e contingências | 3 |
 
 ## 2. Prioridades
+
+::: {.priority-grid}
+<div class='priority critical'><strong>Dourado</strong><br>Restabelecer articulação</div><div class='priority attention'><strong>Aurora</strong><br>Recuperar participação</div><div class='priority attention'><strong>Boa Vista</strong><br>Destravar multiplicação</div><div class='priority positive'><strong>Cedro</strong><br>Aprender e compartilhar</div>
+:::
+
 
 | Município | Ação inicial |
 |---|---|
@@ -37,3 +52,11 @@ Conversar reservadamente, sem culpa: “O que está tornando o programa difícil
 ## 5. Incentivos e gamificação
 
 Ciclos quinzenais com metas ajustadas ao ponto de partida. Reconhecer evolução em relação à meta pactuada, sessões de multiplicação realizadas e práticas úteis verificadas. Oferecer espaço de protagonismo e reconhecimento coletivo, sem ranking público punitivo. Evitar premiar cliques ou quantidade de relatos. Comparar evolução de participação, conclusão e alcance antes/depois, por contexto; observar carga de trabalho e qualidade. Se viável, introduzir em fases para comparação, sem atribuir causalidade a um simples antes/depois.
+
+## Por que esses pilares fazem sentido?
+
+- [Enap — Facilitação de projetos de inovação com IA](https://suap.enap.gov.br/vitrine/curso/2503/): formação voltada também a agentes multiplicadores no ambiente de trabalho.
+- [Enap — Rede TEIA](https://www2.enap.gov.br/inovacao/liia/rede-de-inovacao-em-inteligencia-artificial-para-governo/): exemplo brasileiro de troca de experiências em IA no setor público.
+- [Sailer e Homner (2020) — The Gamification of Learning](https://doi.org/10.1007/s10648-019-09498-w): meta-análise de aprendizagem gamificada; efeitos variam conforme desenho e contexto, não garantem resultado municipal.
+- [PRINCE2 — Manage by exception](https://prince2.wiki/principles/manage-by-exception/): delegação com tolerâncias e escalonamento de desvios.
+- [RIL — descrição da vaga](https://redinnovacionlocal.org/espiritu-ril/novedades/vaga-pessoa-facilitadora-de-programa-governos-na-era-da-ia): aprendizagem entre pares, multiplicação e monitoramento. O embaixador é uma proposta minha, não uma função oficial do programa.

@@ -1,19 +1,32 @@
 ---
 title: "Governos na Era da IA"
-subtitle: "Pessoas, incentivos e tecnologia"
+subtitle: "Uma metodologia para mobilizar pessoas e acompanhar programas municipais em escala"
 ---
-Estudo de caso independente — Caio Velasco. Dados e situações fictícios.
-
-::: {.metrics}
-**30 municípios** · **3.000 participantes** · **30 horas semanais**
+::: {.eyebrow}
+ESTUDO DE CASO INDEPENDENTE · CAIO VELASCO
 :::
 
-## Uma estratégia integrada
+::: {.hero}
+Como acompanhar 3.000 pessoas sem perder a proximidade com as equipes? Uma proposta que combina liderança local, incentivos, gestão por exceção e IA responsável.
+:::
 
-- **Pessoas:** rede de embaixadores locais, em articulação com os pontos focais.
-- **Incentivos:** reconhecer evolução, colaboração e aplicação prática.
-- **Tecnologia:** centralizar informações e usar IA para interpretar relatos.
+::: {.metric-grid}
+<div class="metric"><strong>30</strong><span>Municípios</span></div>
+<div class="metric"><strong>3.000</strong><span>Participantes</span></div>
+<div class="metric"><strong>30h</strong><span>Jornada semanal</span></div>
+:::
 
-Descentralizar a execução, centralizar a informação e ampliar a capacidade humana.
+## Quatro pilares, uma metodologia
 
-[Modelo de gestão](gestao.qmd) · [Aplicações de IA](aplicacoes-ia.qmd) · [Ver demonstração](prototipo.qmd)
+::: {.pillar-grid}
+<div class="pillar"><small>01 · PESSOAS</small><h3>Descentralizar a execução</h3><p>Embaixadores entre as lideranças: confiança, protagonismo e multiplicação.</p></div>
+<div class="pillar"><small>02 · INCENTIVOS</small><h3>Alinhar comportamentos</h3><p>Reconhecer evolução, colaboração e aplicações úteis, não cliques.</p></div>
+<div class="pillar"><small>03 · GESTÃO</small><h3>Gerir por exceção</h3><p>Centralizar informação, acompanhar todos e intervir conforme necessidades.</p></div>
+<div class="pillar"><small>04 · TECNOLOGIA</small><h3>Ampliar a capacidade humana</h3><p>LLM interpreta relatos; o facilitador valida e decide.</p></div>
+:::
+
+## Explore a proposta
+
+[Modelo de gestão](gestao.qmd){.btn .btn-primary} [Aplicações de IA](aplicacoes-ia.qmd){.btn .btn-outline-primary} [Ver protótipo](prototipo.qmd){.btn .btn-outline-primary}
+
+Todos os casos e dados da demonstração são fictícios. Esta não é uma plataforma oficial da RIL.

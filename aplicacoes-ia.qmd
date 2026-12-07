@@ -1,6 +1,10 @@
 ---
 title: "Aplicações de IA"
 ---
+::: {.eyebrow}
+PARTE 2 · INTELIGÊNCIA ARTIFICIAL RESPONSÁVEL
+:::
+
 ## Problema concreto
 
 Área: gestão interna municipal. Suponho uma prefeitura que coordena programas de capacitação em diversas secretarias, com equipes descentralizadas e poucos profissionais para consolidar relatos. O caso dos 30 municípios é uma demonstração análoga desse problema.
@@ -23,6 +27,11 @@ flowchart TD
  D --> E
  E --> F[Facilitador valida e decide]
 ```
+
+::: {.callout-note}
+## Precedente real
+O governo britânico desenvolveu o [Consult](https://www.gov.uk/algorithmic-transparency-records/dsit-consult) para identificar temas em respostas qualitativas a consultas públicas. Em uma [aplicação na Escócia](https://www.gov.uk/government/news/government-built-humphrey-ai-tool-reviews-responses-to-consultation-for-first-time-in-bid-to-save-millions), a ferramenta analisou mais de 2.000 respostas. É um precedente de viabilidade, não prova de eficácia do nosso protótipo.
+:::
 
 ## Antes de testar com a prefeitura
 
