@@ -1,0 +1,21 @@
+project:
+  type: website
+  output-dir: docs
+website:
+  title: 'Governos na Era da IA'
+  navbar:
+    left:
+      - href: index.qmd
+        text: Início
+      - href: gestao.qmd
+        text: Modelo de gestão
+      - href: aplicacoes-ia.qmd
+        text: Aplicações de IA
+      - href: prototipo.qmd
+        text: Protótipo
+format:
+  html:
+    theme: flatly
+    css: styles.css
+    toc: false
+    lang: pt-BR
