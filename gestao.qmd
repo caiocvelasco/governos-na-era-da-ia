@@ -86,6 +86,10 @@ No início de cada quinzena, o facilitador e os embaixadores pactuam um desafio 
 | Gamificação | Publicar desafios quinzenais e marcos de progresso no painel compartilhado. |
 | Colaboração | Reconhecer apoio entre municípios durante os encontros coletivos. |
 
+**Cedro como oportunidade de aprendizagem.** Entrevistaria a servidora, com consentimento, para conhecer a tarefa, a ferramenta, os benefícios e os riscos. Se a experiência for validada, convidaria a equipe para uma demonstração breve e disponibilizaria um roteiro adaptável aos outros municípios. Acompanharia sua adoção, sem presumir que a mesma prática funcione em todos.
+
+O painel de engajamento seria o espaço digital para dar visibilidade a iniciativas como a de Cedro, reconhecer conquistas e acompanhar desafios coletivos.
+
 <div class="dashboard-example">
 <div class="dashboard-heading"><strong>Painel de engajamento</strong><span>Compartilhado com as equipes</span></div>
 <div class="challenge"><small>DESAFIO DA QUINZENA</small><h3>Da teoria à prática</h3><p>Identificar uma tarefa cotidiana em que a IA possa ajudar e compartilhar o aprendizado com os colegas.</p></div>
@@ -97,7 +101,7 @@ No início de cada quinzena, o facilitador e os embaixadores pactuam um desafio 
 <p class="dashboard-note">Indicadores inteiramente fictícios para ilustrar a proposta. Sem exposição de dificuldades individuais ou ranking público.</p>
 </div>
 
-**Cedro como oportunidade de aprendizagem.** Entrevistaria a servidora, com consentimento, para conhecer a tarefa, a ferramenta, os benefícios e os riscos. Se a experiência for validada, convidaria a equipe para uma demonstração breve e disponibilizaria um roteiro adaptável aos outros municípios. Acompanharia sua adoção, sem presumir que a mesma prática funcione em todos.
+### Como avaliar a efetividade dos incentivos?
 
 Para avaliar os incentivos, observaria participação, conclusão, cumprimento das metas e alcance da multiplicação, além da carga de trabalho e da qualidade das atividades. Compararia a evolução por contexto e, se viável, introduziria a estratégia em fases. Um simples antes/depois não demonstra causalidade.
 
