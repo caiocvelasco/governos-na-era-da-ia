@@ -18,4 +18,5 @@ format:
     theme: flatly
     css: styles.css
     toc: false
+    link-external-newwindow: true
     lang: pt-BR
