@@ -1,6 +1,14 @@
 ---
 title: "Aplicações de IA"
 ---
+
+
+::: {.journey}
+<div class="journey-label">Percurso da proposta · etapa 2 de 3</div>
+<nav class="journey-steps" aria-label="Etapas da proposta"><a href="gestao.html" class="journey-step"><span class="step-number">1</span><span>Modelo de gestão</span></a><span class="step-arrow" aria-hidden="true">→</span><a href="aplicacoes-ia.html" class="journey-step current" aria-current="page"><span class="step-number">2</span><span>Aplicações de IA</span></a><span class="step-arrow" aria-hidden="true">→</span><a href="prototipo.html" class="journey-step"><span class="step-number">3</span><span>Protótipo</span></a></nav>
+<div class="journey-controls"><a href="gestao.html">← Modelo de gestão</a><a href="prototipo.html">Próxima etapa: Protótipo →</a></div>
+:::
+
 ::: {.eyebrow}
 PARTE 2 · INTELIGÊNCIA ARTIFICIAL RESPONSÁVEL
 :::
@@ -37,4 +45,11 @@ O governo britânico desenvolveu o [Consult](https://www.gov.uk/algorithmic-tran
 
 Conhecer processo atual, volume e formatos dos relatos, possibilidade de exportar dados, papéis e permissões, regras de proteção de dados, ferramentas autorizadas e tempo gasto na triagem manual. Definir categorias e critérios com servidores; não enviar dados pessoais ou sigilosos a ferramentas não autorizadas.
 
-[Ver protótipo](prototipo.qmd)
+
+
+::: {.journey}
+<div class="journey-label">Percurso da proposta · etapa 2 de 3</div>
+<nav class="journey-steps" aria-label="Etapas da proposta"><a href="gestao.html" class="journey-step"><span class="step-number">1</span><span>Modelo de gestão</span></a><span class="step-arrow" aria-hidden="true">→</span><a href="aplicacoes-ia.html" class="journey-step current" aria-current="page"><span class="step-number">2</span><span>Aplicações de IA</span></a><span class="step-arrow" aria-hidden="true">→</span><a href="prototipo.html" class="journey-step"><span class="step-number">3</span><span>Protótipo</span></a></nav>
+<div class="journey-controls"><a href="gestao.html">← Modelo de gestão</a><a href="prototipo.html">Próxima etapa: Protótipo →</a></div>
+:::
+
