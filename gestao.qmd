@@ -2,7 +2,6 @@
 title: "Modelo de gestão e engajamento"
 ---
 
-
 ::: {.journey}
 <div class="journey-label">Percurso da proposta · etapa 1 de 3</div>
 <nav class="journey-steps" aria-label="Etapas da proposta"><a href="gestao.html" class="journey-step current" aria-current="page"><span class="step-number">1</span><span>Modelo de gestão</span></a><span class="step-arrow" aria-hidden="true">→</span><a href="aplicacoes-ia.html" class="journey-step"><span class="step-number">2</span><span>Aplicações de IA</span></a><span class="step-arrow" aria-hidden="true">→</span><a href="prototipo.html" class="journey-step"><span class="step-number">3</span><span>Protótipo</span></a></nav>
@@ -13,66 +12,148 @@ title: "Modelo de gestão e engajamento"
 PARTE 1 · PESSOAS, INCENTIVOS E GESTÃO
 :::
 
-## 1. Acompanhamento da carteira
+## Entendendo o programa
 
-Cada município tem 10 lideranças e 90 multiplicandos. Proponho convidar uma das lideranças, voluntariamente e com apoio do ponto focal, para atuar como embaixador; não é uma nova camada hierárquica. A função é conectar colegas, compartilhar práticas e registrar dificuldades em um relato semanal de três minutos. O ponto focal mantém a articulação institucional.
+O programa já está em andamento. O facilitador acompanha 30 municípios, com apoio da coordenação. Em cada município, dez lideranças participam das capacitações e cada uma deve capacitar outras nove pessoas. São 100 participantes por município, incluindo as lideranças.
 
-**Gestão por exceção.** Acompanhar todos, delegar dentro de metas pactuadas e intervir quando houver desvios. É uma adaptação do princípio PRINCE2 de tolerâncias e escalonamento. Alertas iniciais: ausência de ponto focal, encontro não confirmado, queda de participação ou atraso frente à meta; revisar com cada equipe.
+<div class="program-flow" role="img" aria-label="Coordenação apoia o facilitador, que acompanha 30 municípios. Em cada município, dez lideranças capacitam outros 90 participantes.">
+<div class="program-node">Coordenação do programa</div>
+<div class="program-arrow">↓</div>
+<div class="program-node">Facilitador <small>30 horas semanais</small></div>
+<div class="program-arrow">↓</div>
+<div class="program-node">30 municípios</div>
+<div class="program-arrow">↓</div>
+<div class="program-branches">
+<div class="program-municipality"><strong>Município 1</strong><div class="program-node">10 lideranças</div><div class="program-arrow">↓</div><div class="program-node">90 participantes</div></div>
+<div class="program-municipality"><strong>Município 2</strong><div class="program-node">10 lideranças</div><div class="program-arrow">↓</div><div class="program-node">90 participantes</div></div>
+<span class="program-ellipsis">…</span>
+<div class="program-municipality"><strong>Município 30</strong><div class="program-node">10 lideranças</div><div class="program-arrow">↓</div><div class="program-node">90 participantes</div></div>
+</div>
+</div>
 
-::: {.flow-row}
-<div>Facilitador<br><small>30 municípios</small></div><span>→</span><div>Embaixador + ponto focal<br><small>articulação local</small></div><span>→</span><div>10 lideranças<br><small>90 colegas capacitados</small></div>
+O desafio é manter a proximidade com as equipes sem depender do acompanhamento individual de 3.000 pessoas. Para isso, proponho fortalecer a atuação local, criar incentivos ao engajamento e organizar a informação para orientar as intervenções.
+
+## Pilar 1 — Pessoas: descentralizar a execução
+
+::: {.eyebrow}
+QUESTÃO 1 · ACOMPANHAMENTO DA CARTEIRA
 :::
 
-Centralizaria avanço e conclusão das capacitações (plataforma existente), presença quando disponível, alcance da multiplicação, relato semanal, responsável, próxima ação e prazo. Ausência de informação gera alerta de verificação, não nota zero. Compararia tendência e metas pactuadas.
+**Por que uma rede de embaixadores?** Colegas que conhecem a realidade local podem ajudar a aproximar a capacitação das tarefas cotidianas. Proponho convidar uma das dez lideranças de cada município, considerando iniciativa, confiança dos colegas e disponibilidade, para atuar voluntariamente como embaixador, com apoio do ponto focal.
+
+O embaixador conecta colegas, compartilha experiências, identifica obstáculos e registra necessidades de apoio. O ponto focal mantém a articulação institucional. As dez lideranças continuam responsáveis pela multiplicação: não se cria uma nova hierarquia nem se transfere toda a carga ao embaixador.
+
+A proposta se inspira na formação de [agentes multiplicadores da Enap](https://suap.enap.gov.br/vitrine/curso/2503/) e na troca de experiências da [Rede TEIA](https://www2.enap.gov.br/inovacao/liia/rede-de-inovacao-em-inteligencia-artificial-para-governo/).
+
+## Pilar 2 — Incentivos: estimular o engajamento
+
+::: {.eyebrow}
+QUESTÕES 3 E 5 · BOAS PRÁTICAS E GAMIFICAÇÃO
+:::
+
+Uma rede local só funciona se as pessoas tiverem condições e motivação para participar. Além de pactuar tempo para as atividades com as chefias, proponho reconhecer comportamentos que contribuam para os objetivos do programa.
+
+<div class="pillar-grid">
+<div class="pillar"><h3>Evolução</h3><p>Reconhecer progresso frente a metas quinzenais pactuadas, considerando o ponto de partida de cada equipe.</p></div>
+<div class="pillar"><h3>Multiplicação</h3><p>Valorizar sessões realizadas e participação efetiva dos colegas, não apenas cliques ou certificados.</p></div>
+<div class="pillar"><h3>Aplicação prática</h3><p>Dar visibilidade a experiências úteis e verificadas, com protagonismo dos servidores.</p></div>
+<div class="pillar"><h3>Colaboração</h3><p>Reconhecer equipes que compartilham aprendizados e apoiam outras prefeituras.</p></div>
+</div>
+
+A gamificação seria cooperativa, com marcos de progresso e reconhecimento coletivo a cada ciclo, sem ranking público punitivo. A [meta-análise de Sailer e Homner (2020)](https://doi.org/10.1007/s10648-019-09498-w) oferece evidência sobre gamificação na aprendizagem, mas seus efeitos dependem do contexto e do desenho.
+
+**Cedro como oportunidade de aprendizagem.** Entrevistaria a servidora, com consentimento, para conhecer a tarefa, a ferramenta, os benefícios e os riscos. Se a experiência for validada, convidaria a equipe para uma demonstração breve e disponibilizaria um roteiro adaptável aos outros municípios. Acompanharia sua adoção, sem presumir que a mesma prática funcione em todos.
+
+Para avaliar os incentivos, observaria participação, conclusão, cumprimento das metas e alcance da multiplicação, além da carga de trabalho e da qualidade das atividades. Compararia a evolução por contexto e, se viável, introduziria a estratégia em fases. Um simples antes/depois não demonstra causalidade.
+
+## Pilar 3 — Gestão: centralizar a informação
+
+::: {.eyebrow}
+QUESTÕES 1 E 2 · ACOMPANHAMENTO E PRIORIZAÇÃO
+:::
+
+Com a execução descentralizada, o facilitador precisa saber o que acontece em cada município. Proponho reunir duas fontes de informação em uma base única de acompanhamento.
+
+<div class="pillar-grid">
+<div class="pillar"><small>FONTE 1 · EXISTENTE</small><h3>Dados quantitativos</h3><p>Avanço e conclusão das capacitações. Presença e alcance da multiplicação, se disponíveis ou coletados de forma complementar.</p></div>
+<div class="pillar"><small>FONTE 2 · PROPOSTA</small><h3>Relatos qualitativos</h3><p>Um breve registro semanal do embaixador sobre dificuldades, experiências positivas e necessidades de apoio.</p></div>
+</div>
+
+### Como receber os relatos?
+
+Utilizaria um formulário digital simples, preferencialmente na plataforma existente, se ela oferecer essa funcionalidade, ou em uma ferramenta institucional autorizada, como Microsoft Forms ou Google Forms. A meta inicial é cerca de três minutos por semana, a ser ajustada com as equipes.
+
+<div class="weekly-form">
+<strong>Acompanhamento semanal</strong>
+<small>Exemplo ilustrativo · sem envio ou armazenamento</small>
+<label for="weekly-city">Município</label>
+<select id="weekly-city"><option>Aurora (SC)</option><option>Boa Vista (RR)</option><option>Cedro (CE)</option><option>Dourado (SP)</option></select>
+<label for="weekly-progress">Como foi o andamento do programa nesta semana?</label>
+<textarea id="weekly-progress" rows="2" placeholder="Descreva brevemente"></textarea>
+<label for="weekly-barriers">Quais foram as principais dificuldades?</label>
+<textarea id="weekly-barriers" rows="2" placeholder="Descreva brevemente"></textarea>
+<label for="weekly-positive">Houve alguma experiência positiva?</label>
+<textarea id="weekly-positive" rows="2" placeholder="Descreva brevemente"></textarea>
+<label for="weekly-support">Em que vocês precisam de apoio?</label>
+<textarea id="weekly-support" rows="2" placeholder="Descreva brevemente"></textarea>
+</div>
+
+A base consolidada reuniria os indicadores, os relatos, as metas pactuadas e o histórico de ações, com responsável e prazo. Informações ausentes seriam sinalizadas para verificação, nunca tratadas como desempenho zero.
+
+### Da informação à gestão por exceção
+
+Com essa visão centralizada, posso acompanhar todos os municípios sem dedicar o mesmo tempo a cada um. A **gestão por exceção** consiste em delegar a execução dentro de limites acordados e intervir quando surgem desvios ou obstáculos que exigem apoio. A proposta adapta um princípio do <span class="source-tip"><a href="https://prince2.wiki/principles/manage-by-exception/">PRINCE2</a><span class="source-tooltip">Referência de gestão de projetos: delegar autoridade dentro de tolerâncias acordadas e escalonar desvios. Não é uma metodologia exigida pela RIL.</span></span> à realidade municipal.
+
+Alertas iniciais incluem ausência de ponto focal, encontro não confirmado, queda de participação e atraso em relação às metas pactuadas. Os critérios seriam revisados com as equipes; o alerta orienta a conversa, não substitui o diagnóstico humano.
+
+## A metodologia na prática
+
+::: {.eyebrow}
+QUESTÕES 1, 2 E 4 · TEMPO, PRIORIDADES E INTERVENÇÕES
+:::
+
+### Como distribuir as 30 horas semanais?
+
+A gestão por exceção permite reservar tempo tanto para monitorar toda a carteira quanto para apoiar equipes com dificuldades. Minha distribuição inicial seria:
 
 | Atividade semanal | Horas |
 |---|---:|
 | Revisão dos 30 municípios e atualização do painel | 6 |
 | Intervenções prioritárias | 12 |
-| Contatos de rotina em rodízio e plantão coletivo | 6 |
+| Contatos em rodízio e plantão coletivo | 6 |
 | Boas práticas e incentivos | 3 |
 | Coordenação e contingências | 3 |
+| **Total** | **30** |
 
-## 2. Prioridades
+A distribuição seria flexível conforme os alertas e a evolução das equipes.
 
-::: {.priority-grid}
-<div class='priority critical'><strong>Dourado</strong><br>Restabelecer articulação</div><div class='priority attention'><strong>Aurora</strong><br>Recuperar participação</div><div class='priority attention'><strong>Boa Vista</strong><br>Destravar multiplicação</div><div class='priority positive'><strong>Cedro</strong><br>Aprender e compartilhar</div>
-:::
+### Onde intervir primeiro?
 
+Aplicando os critérios de gestão por exceção aos quatro casos fictícios do enunciado:
 
-| Município | Ação inicial |
-|---|---|
-| Dourado | Acionar coordenação imediatamente e solicitar indicação de ponto focal interino; confirmar encontro. |
-| Aurora | Escutar equipe, identificar sobrecarga, renegociar ações e acompanhar presença no próximo encontro. |
-| Boa Vista | Demonstrar uso ligado a tarefas reais; pactuar primeira rodada de multiplicação. |
-| Cedro | Investigar experiência positiva e reservar espaço para compartilhamento. |
+<div class="priority-grid">
+<div class="priority critical"><strong>1 · Dourado (SP)</strong><p>Sem ponto focal e sem encontro confirmado. Acionar imediatamente a coordenação e solicitar responsável interino à prefeitura.</p></div>
+<div class="priority attention"><strong>2 · Aurora (SC)</strong><p>Queda de participação: apenas quatro das dez lideranças compareceram. Escutar a equipe e pactuar uma retomada viável.</p></div>
+<div class="priority attention"><strong>3 · Boa Vista (RR)</strong><p>Multiplicação ainda não ocorreu. Demonstrar utilidade em tarefas reais e pactuar a primeira rodada de capacitação dos colegas.</p></div>
+<div class="priority positive"><strong>4 · Cedro (CE)</strong><p>Avanço e experiência promissora. Investigar e validar a prática para compartilhar com a rede.</p></div>
+</div>
 
-Nos demais 26, revisão semanal e contato em rodízio; antecipar contato se houver alerta. Escalar impedimentos institucionais, riscos de dados ou impasses após tentativa pactuada, levando evidências, ações realizadas, alternativas e decisão necessária.
+Os outros 26 municípios continuam sob revisão semanal, com contatos em rodízio e antecipação de apoio quando necessário. A ordem inicial prioriza a continuidade institucional, depois o engajamento e a multiplicação; Cedro permanece uma oportunidade ativa de aprendizagem.
 
-## 3. Boas práticas
+### Como conduzir uma situação delicada?
 
-Entrevistar a servidora de Cedro com consentimento; entender tarefa, contexto, ferramenta, benefício e limitações. Validar a experiência antes de divulgar; convidá-la para uma demonstração curta e disponibilizar roteiro adaptável. Acompanhar adoção por outros municípios.
+Em Aurora, começaria com uma conversa reservada, sem culpabilizar a equipe: “O que está tornando o programa difícil de encaixar na rotina?”. Ouviria as lideranças, buscaria uma tarefa em que a IA possa ajudar e pactuaria um próximo passo pequeno, com responsável e prazo. Na semana seguinte, verificaria a evolução e as dificuldades persistentes.
 
-## 4. Situação delicada: Aurora
+Envolveria a coordenação imediatamente em Dourado e também diante de impedimentos institucionais, riscos de dados ou impasses que não possam ser resolvidos localmente. Levaria evidências, ações já tentadas, alternativas e a decisão ou apoio necessários.
 
-Conversar reservadamente, sem culpa: “O que está tornando o programa difícil de encaixar na rotina?”. Ouvir lideranças, identificar uma tarefa na qual IA possa ajudar e pactuar um próximo passo pequeno, responsável e prazo. Retomar contato na semana seguinte; verificar presença e dificuldades. Se faltar autorização ou tempo protegido, solicitar apoio institucional.
+## Do acompanhamento à inteligência artificial
 
-## 5. Incentivos e gamificação
+Ao receber relatos de 30 municípios toda semana, surge um novo desafio: como interpretar essas informações, identificar padrões e orientar intervenções sem aumentar a carga de trabalho?
 
-Ciclos quinzenais com metas ajustadas ao ponto de partida. Reconhecer evolução em relação à meta pactuada, sessões de multiplicação realizadas e práticas úteis verificadas. Oferecer espaço de protagonismo e reconhecimento coletivo, sem ranking público punitivo. Evitar premiar cliques ou quantidade de relatos. Comparar evolução de participação, conclusão e alcance antes/depois, por contexto; observar carga de trabalho e qualidade. Se viável, introduzir em fases para comparação, sem atribuir causalidade a um simples antes/depois.
-
-## Por que esses pilares fazem sentido?
-
-- [Enap — Facilitação de projetos de inovação com IA](https://suap.enap.gov.br/vitrine/curso/2503/): formação voltada também a agentes multiplicadores no ambiente de trabalho.
-- [Enap — Rede TEIA](https://www2.enap.gov.br/inovacao/liia/rede-de-inovacao-em-inteligencia-artificial-para-governo/): exemplo brasileiro de troca de experiências em IA no setor público.
-- [Sailer e Homner (2020) — The Gamification of Learning](https://doi.org/10.1007/s10648-019-09498-w): meta-análise de aprendizagem gamificada; efeitos variam conforme desenho e contexto, não garantem resultado municipal.
-- [PRINCE2 — Manage by exception](https://prince2.wiki/principles/manage-by-exception/): delegação com tolerâncias e escalonamento de desvios.
-- [RIL — descrição da vaga](https://redinnovacionlocal.org/espiritu-ril/novedades/vaga-pessoa-facilitadora-de-programa-governos-na-era-da-ia): aprendizagem entre pares, multiplicação e monitoramento. O embaixador é uma proposta minha, não uma função oficial do programa.
-
+É aqui que entra o quarto pilar: utilizar IA para ampliar a capacidade de análise do facilitador, preservando a decisão humana.
 
 ::: {.journey}
 <div class="journey-label">Percurso da proposta · etapa 1 de 3</div>
 <nav class="journey-steps" aria-label="Etapas da proposta"><a href="gestao.html" class="journey-step current" aria-current="page"><span class="step-number">1</span><span>Modelo de gestão</span></a><span class="step-arrow" aria-hidden="true">→</span><a href="aplicacoes-ia.html" class="journey-step"><span class="step-number">2</span><span>Aplicações de IA</span></a><span class="step-arrow" aria-hidden="true">→</span><a href="prototipo.html" class="journey-step"><span class="step-number">3</span><span>Protótipo</span></a></nav>
 <div class="journey-controls"><a href="index.html">← Início</a><a href="aplicacoes-ia.html">Próxima etapa: Aplicações de IA →</a></div>
 :::
-
