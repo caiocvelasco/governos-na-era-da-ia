@@ -45,6 +45,19 @@ O embaixador conecta colegas, compartilha experiências, identifica obstáculos 
 
 A proposta se inspira na formação de [agentes multiplicadores da Enap](https://suap.enap.gov.br/vitrine/curso/2503/) e na troca de experiências da [Rede TEIA](https://www2.enap.gov.br/inovacao/liia/rede-de-inovacao-em-inteligencia-artificial-para-governo/).
 
+### Manter a proximidade: encontros e comunidade de prática
+
+Os relatos semanais complementam, mas não substituem, a interação humana. Proponho uma rotina leve de encontros, articulada com o calendário de capacitações já existente:
+
+| Encontro | Frequência proposta | Objetivo |
+|---|---|---|
+| Comunidade de embaixadores | Quinzenal · 45 min | Reunir os 30 embaixadores para trocar experiências, apresentar práticas e discutir dificuldades comuns. |
+| Plantão de dúvidas | Semanal · 1h | Apoio aberto às lideranças, sem exigir presença de todas. |
+| Reuniões direcionadas | Conforme necessidade | Escutar equipes, remover obstáculos e pactuar próximos passos. |
+| Alinhamento com a coordenação | Semanal · 30 min | Discutir impedimentos institucionais e decisões que exigem apoio. |
+
+A comunidade de embaixadores funciona como uma comunidade de prática: um espaço recorrente de aprendizagem entre colegas. O encontro deve produzir encaminhamentos úteis, não mais burocracia. As frequências são propostas iniciais, ajustáveis conforme a adesão e o calendário do programa.
+
 ## Pilar 2 — Incentivos: estimular o engajamento
 
 ::: {.eyebrow}
@@ -119,10 +132,10 @@ A gestão por exceção permite reservar tempo tanto para monitorar toda a carte
 | Atividade semanal | Horas |
 |---|---:|
 | Revisão dos 30 municípios e atualização do painel | 6 |
-| Intervenções prioritárias | 12 |
-| Contatos em rodízio e plantão coletivo | 6 |
-| Boas práticas e incentivos | 3 |
-| Coordenação e contingências | 3 |
+| Intervenções prioritárias, incluindo reuniões direcionadas | 12 |
+| Contatos em rodízio e plantão semanal (1h) | 6 |
+| Boas práticas, incentivos e encontro quinzenal (45 min) | 3 |
+| Coordenação (30 min de alinhamento semanal) e contingências | 3 |
 | **Total** | **30** |
 
 A distribuição seria flexível conforme os alertas e a evolução das equipes.
@@ -150,7 +163,7 @@ Envolveria a coordenação imediatamente em Dourado e também diante de impedime
 
 Ao receber relatos de 30 municípios toda semana, surge um novo desafio: como interpretar essas informações, identificar padrões e orientar intervenções sem aumentar a carga de trabalho?
 
-É aqui que entra o quarto pilar: utilizar IA para ampliar a capacidade de análise do facilitador, preservando a decisão humana.
+É aqui que entra o quarto pilar: utilizar IA para ampliar a capacidade de análise do facilitador, preservando a decisão humana. A tecnologia não substitui a proximidade humana: busca liberar tempo para as interações em que a presença do facilitador gera valor.
 
 ::: {.journey}
 <div class="journey-label">Percurso da proposta · etapa 1 de 3</div>
