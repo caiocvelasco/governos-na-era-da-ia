@@ -33,7 +33,37 @@ O programa já está em andamento. O facilitador acompanha 30 municípios, com a
 
 O desafio é manter a proximidade com as equipes sem depender do acompanhamento individual de 3.000 pessoas. Para isso, proponho fortalecer a atuação local, criar incentivos ao engajamento e organizar a informação para orientar as intervenções.
 
-## Pilar 1 — Pessoas: descentralizar a execução
+## Os quatro pilares
+
+<div class="pillar-grid compact-pillars">
+<a class="pillar" href="#pessoas"><small>01</small><h3>Pessoas</h3><p>Descentralizar a execução.</p></a>
+<a class="pillar" href="#incentivos"><small>02</small><h3>Incentivos</h3><p>Estimular o engajamento.</p></a>
+<a class="pillar" href="#gestao"><small>03</small><h3>Gestão</h3><p>Centralizar e priorizar.</p></a>
+<a class="pillar" href="aplicacoes-ia.html"><small>04</small><h3>IA</h3><p>Ampliar a capacidade de análise.</p></a>
+</div>
+
+## Como tudo se conecta
+
+A plataforma existente acompanha avanço e conclusão das capacitações. Os dois painéis são **visualizações propostas**, não funcionalidades confirmadas dessa plataforma. Sempre que possível, aproveitaria a infraestrutura já disponível.
+
+```{mermaid}
+flowchart TD
+ P[Pessoas: embaixadores e encontros] --> I[Incentivos: metas e reconhecimento]
+ P --> R[Formulário semanal: relatos]
+ Q[Plataforma existente: avanço e conclusão] --> B[Base centralizada proposta]
+ R --> B
+ I --> B
+ B --> E[Painel de engajamento: progresso e conquistas validadas]
+ B --> G[Painel de gestão: indicadores e relatos]
+ R -. IA proposta: estrutura relatos .-> G
+ G --> D[Facilitador: gestão por exceção]
+ D --> A[Intervenção e acompanhamento]
+ A -. Novo ciclo .-> P
+```
+
+<div class="method-rail" aria-label="Percurso da metodologia"><strong>Metodologia</strong><a href="#pessoas">01 · Pessoas</a><a href="#incentivos">02 · Incentivos</a><a href="#gestao">03 · Gestão</a><a href="#operacao">Decisão e ação</a><a href="aplicacoes-ia.html">04 · IA →</a></div>
+
+## Pilar 1 — Pessoas: descentralizar a execução {#pessoas}
 
 ::: {.eyebrow}
 QUESTÃO 1 · ACOMPANHAMENTO DA CARTEIRA
@@ -47,7 +77,7 @@ A proposta se inspira na formação de [agentes multiplicadores da Enap](https:/
 
 ### Manter a proximidade: encontros e comunidade de prática
 
-Os relatos semanais complementam, mas não substituem, a interação humana. Proponho uma rotina leve de encontros, articulada com o calendário de capacitações já existente:
+A rede de embaixadores precisa de espaços recorrentes para criar vínculos e trocar experiências. Os encontros são o mecanismo humano do Pilar 1; os incentivos do Pilar 2 aproveitam esses mesmos espaços. Proponho uma rotina leve, articulada com o calendário existente:
 
 | Encontro | Frequência proposta | Objetivo |
 |---|---|---|
@@ -58,7 +88,7 @@ Os relatos semanais complementam, mas não substituem, a interação humana. Pro
 
 A comunidade de embaixadores funciona como uma comunidade de prática: um espaço recorrente de aprendizagem entre colegas. O encontro deve produzir encaminhamentos úteis, não mais burocracia. As frequências são propostas iniciais, ajustáveis conforme a adesão e o calendário do programa.
 
-## Pilar 2 — Incentivos: estimular o engajamento
+## Pilar 2 — Incentivos: estimular o engajamento {#incentivos}
 
 ::: {.eyebrow}
 QUESTÕES 3 E 5 · BOAS PRÁTICAS E GAMIFICAÇÃO
@@ -66,14 +96,7 @@ QUESTÕES 3 E 5 · BOAS PRÁTICAS E GAMIFICAÇÃO
 
 Uma rede local só funciona se as pessoas tiverem condições e motivação para participar. Além de pactuar tempo para as atividades com as chefias, proponho reconhecer comportamentos que contribuam para os objetivos do programa.
 
-<div class="pillar-grid">
-<div class="pillar"><h3>Evolução</h3><p>Reconhecer progresso frente a metas quinzenais pactuadas, considerando o ponto de partida de cada equipe.</p></div>
-<div class="pillar"><h3>Multiplicação</h3><p>Valorizar sessões realizadas e participação efetiva dos colegas, não apenas cliques ou certificados.</p></div>
-<div class="pillar"><h3>Aplicação prática</h3><p>Dar visibilidade a experiências úteis e verificadas, com protagonismo dos servidores.</p></div>
-<div class="pillar"><h3>Colaboração</h3><p>Reconhecer equipes que compartilham aprendizados e apoiam outras prefeituras.</p></div>
-</div>
-
-A gamificação seria cooperativa, com marcos de progresso e reconhecimento coletivo a cada ciclo, sem ranking público punitivo. A [meta-análise de Sailer e Homner (2020)](https://doi.org/10.1007/s10648-019-09498-w) oferece evidência sobre gamificação na aprendizagem, mas seus efeitos dependem do contexto e do desenho.
+A gamificação seria cooperativa: reconhecer evolução frente às próprias metas, multiplicação, aplicação prática e colaboração, sem ranking público punitivo. A [meta-análise de Sailer e Homner (2020)](https://doi.org/10.1007/s10648-019-09498-w) indica que os efeitos dependem do desenho e do contexto.
 
 ### Como os incentivos funcionariam na prática?
 
@@ -105,7 +128,7 @@ O painel de engajamento seria o espaço digital para dar visibilidade a iniciati
 
 Para avaliar os incentivos, observaria participação, conclusão, cumprimento das metas e alcance da multiplicação, além da carga de trabalho e da qualidade das atividades. Compararia a evolução por contexto e, se viável, introduziria a estratégia em fases. Um simples antes/depois não demonstra causalidade.
 
-## Pilar 3 — Gestão: centralizar a informação
+## Pilar 3 — Gestão: centralizar a informação {#gestao}
 
 ::: {.eyebrow}
 QUESTÕES 1 E 2 · ACOMPANHAMENTO E PRIORIZAÇÃO
@@ -165,7 +188,7 @@ Com essa visão centralizada, posso acompanhar todos os municípios sem dedicar 
 
 Alertas iniciais incluem ausência de ponto focal, encontro não confirmado, queda de participação e atraso em relação às metas pactuadas. Os critérios seriam revisados com as equipes; o alerta orienta a conversa, não substitui o diagnóstico humano.
 
-## A metodologia na prática
+## A metodologia na prática {#operacao}
 
 ::: {.eyebrow}
 QUESTÕES 1, 2 E 4 · TEMPO, PRIORIDADES E INTERVENÇÕES
@@ -173,7 +196,7 @@ QUESTÕES 1, 2 E 4 · TEMPO, PRIORIDADES E INTERVENÇÕES
 
 ### Como distribuir as 30 horas semanais?
 
-A gestão por exceção permite reservar tempo tanto para monitorar toda a carteira quanto para apoiar equipes com dificuldades. Minha distribuição inicial seria:
+O enunciado pede explicar como organizar o acompanhamento dentro de 30 horas semanais; não exige uma tabela de horas. Esta distribuição ilustrativa demonstra a viabilidade operacional do método, reservando tempo para monitoramento e intervenções:
 
 | Atividade semanal | Horas |
 |---|---:|
@@ -207,7 +230,7 @@ Envolveria a coordenação imediatamente em Dourado e também diante de impedime
 
 ## Do acompanhamento à inteligência artificial
 
-Ao receber relatos de 30 municípios toda semana, surge um novo desafio: como interpretar essas informações, identificar padrões e orientar intervenções sem aumentar a carga de trabalho?
+O painel de gestão já permite acompanhar indicadores e consultar relatos sem IA. Mas centralizar textos não resolve o esforço de lê-los, sintetizá-los e identificar padrões semanalmente. Esse é o problema específico que motiva a aplicação de um LLM: estruturar relatos qualitativos para apoiar o painel, sem substituir a plataforma existente nem automatizar decisões.
 
 É aqui que entra o quarto pilar: utilizar IA para ampliar a capacidade de análise do facilitador, preservando a decisão humana. A tecnologia não substitui a proximidade humana: busca liberar tempo para as interações em que a presença do facilitador gera valor.
 
