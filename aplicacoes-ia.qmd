@@ -24,6 +24,10 @@ PARTE 2 · INTELIGÊNCIA ARTIFICIAL RESPONSÁVEL
 
 Escolho monitoramento: informação já prevista no modelo de gestão, baixo custo de teste e possibilidade de revisar cada resultado. Não substitui a plataforma atual.
 
+## Pilar 4 — IA: ampliar a capacidade humana
+
+A inteligência artificial apoia o painel de gestão, não a atribuição de recompensas. O painel de engajamento utiliza indicadores e conquistas validadas, sem precisar de um LLM.
+
 ## Fluxo proposto
 
 ```{mermaid}
@@ -31,10 +35,14 @@ flowchart TD
  A[Plataforma existente: indicadores] --> C[Base centralizada]
  B[Relatos semanais dos embaixadores] --> C
  C --> D[LLM interpreta apenas relatos]
- C --> E[Painel de acompanhamento]
+ C --> E[Painel de gestão restrito]
  D --> E
  E --> F[Facilitador valida e decide]
+ C --> G[Indicadores e conquistas validadas]
+ G --> H[Painel de engajamento compartilhado]
 ```
+
+O fluxo representa uma arquitetura proposta, não uma integração já implementada. As duas visualizações usam a mesma base, com permissões diferentes.
 
 ::: {.callout-note}
 ## Precedente real
