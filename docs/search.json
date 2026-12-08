@@ -77,18 +77,18 @@
     "text": "Percurso da proposta · etapa 2 de 3\n\n\n1Modelo de gestão→2Aplicações de IA→3Protótipo\n\n\n← Modelo de gestãoPróxima etapa: Protótipo →"
   },
   {
-    "objectID": "aplicacoes-ia.html#problema-concreto",
-    "href": "aplicacoes-ia.html#problema-concreto",
+    "objectID": "aplicacoes-ia.html#desafio-escolhido",
+    "href": "aplicacoes-ia.html#desafio-escolhido",
     "title": "Aplicações de IA",
-    "section": "Problema concreto",
-    "text": "Problema concreto\nÁrea: gestão interna municipal. Suponho uma prefeitura que coordena programas de capacitação em diversas secretarias, com equipes descentralizadas e poucos profissionais para consolidar relatos. O caso dos 30 municípios é uma demonstração análoga desse problema.\n\n\n\n\n\n\n\nOportunidade\nBenefício e viabilidade\n\n\n\n\nMonitoramento inteligente\nExtrair obstáculos e evidências de relatos livres, reduzindo leitura repetitiva. Pode ser testado sem integração.\n\n\nDisseminação inteligente\nOrganizar práticas validadas e sugerir adaptações para outras equipes. Depende de conhecer contexto e evidências das práticas.\n\n\n\nEscolho monitoramento: informação já prevista no modelo de gestão, baixo custo de teste e possibilidade de revisar cada resultado. Não substitui a plataforma atual."
+    "section": "Desafio Escolhido",
+    "text": "Desafio Escolhido\nÁrea: gestão interna municipal.\nSuponho uma prefeitura que coordena programas de capacitação em diversas secretarias, com equipes descentralizadas e poucos profissionais para consolidar relatos. O caso dos 30 municípios é uma demonstração análoga desse problema.\n\n\n\n\n\n\n\nOportunidade\nBenefício e viabilidade\n\n\n\n\nMonitoramento inteligente\nExtrair obstáculos e evidências de relatos livres, reduzindo leitura repetitiva. Pode ser testado sem integração.\n\n\nDisseminação inteligente\nOrganizar práticas validadas e sugerir adaptações para outras equipes. Depende de conhecer contexto e evidências das práticas.\n\n\n\nEscolho monitoramento: informação já prevista no modelo de gestão, baixo custo de teste e possibilidade de revisar cada resultado. Não substitui a plataforma atual."
   },
   {
-    "objectID": "aplicacoes-ia.html#pilar-4-ia-ampliar-a-capacidade-humana",
-    "href": "aplicacoes-ia.html#pilar-4-ia-ampliar-a-capacidade-humana",
+    "objectID": "aplicacoes-ia.html#pilar-4---ia-ampliar-a-capacidade-humana",
+    "href": "aplicacoes-ia.html#pilar-4---ia-ampliar-a-capacidade-humana",
     "title": "Aplicações de IA",
-    "section": "Pilar 4 — IA: ampliar a capacidade humana",
-    "text": "Pilar 4 — IA: ampliar a capacidade humana\nA inteligência artificial apoia o painel de gestão, não a atribuição de recompensas. O painel de engajamento utiliza indicadores e conquistas validadas, sem precisar de um LLM."
+    "section": "Pilar 4 - IA: ampliar a capacidade humana",
+    "text": "Pilar 4 - IA: ampliar a capacidade humana\nA inteligência artificial apoia o painel de gestão, não a atribuição de recompensas. O painel de engajamento utiliza indicadores e conquistas validadas, sem precisar de um LLM."
   },
   {
     "objectID": "aplicacoes-ia.html#fluxo-proposto",
@@ -102,7 +102,7 @@
     "href": "aplicacoes-ia.html#antes-de-testar-com-a-prefeitura",
     "title": "Aplicações de IA",
     "section": "Antes de testar com a prefeitura",
-    "text": "Antes de testar com a prefeitura\nConhecer processo atual, volume e formatos dos relatos, possibilidade de exportar dados, papéis e permissões, regras de proteção de dados, ferramentas autorizadas e tempo gasto na triagem manual. Verificar também a disponibilidade de um canal institucional de WhatsApp e as condições para receber, transcrever e armazenar relatos, caso essa evolução seja adotada. Definir categorias e critérios com servidores; não enviar dados pessoais ou sigilosos a ferramentas não autorizadas.\n\n\nPercurso da proposta · etapa 2 de 3\n\n\n1Modelo de gestão→2Aplicações de IA→3Protótipo\n\n\n← Modelo de gestãoPróxima etapa: Protótipo →"
+    "text": "Antes de testar com a prefeitura\nConhecer processo atual, volume e formatos dos relatos, possibilidade de exportar dados, papéis e permissões, regras de proteção de dados, ferramentas autorizadas e tempo gasto na triagem manual.\nVerificar também a disponibilidade de um canal institucional de WhatsApp e as condições para receber, transcrever e armazenar relatos, caso essa evolução seja adotada.\nDefinir categorias e critérios com servidores; não enviar dados pessoais ou sigilosos a ferramentas não autorizadas.\n\n\nPercurso da proposta · etapa 2 de 3\n\n\n1Modelo de gestão→2Aplicações de IA→3Protótipo\n\n\n← Modelo de gestãoPróxima etapa: Protótipo →"
   },
   {
     "objectID": "index.html",
@@ -124,19 +124,5 @@
     "title": "Governos na Era da IA",
     "section": "Explore a proposta",
     "text": "Explore a proposta\n\n\nPercurso da proposta · siga as três etapas em ordem\n\n\n1Modelo de gestão→2Aplicações de IA→3Protótipo\n\n\nTodos os casos e dados da demonstração são fictícios. Esta não é uma plataforma oficial da RIL."
-  },
-  {
-    "objectID": "aplicacoes-ia.html#desafio-escolhido",
-    "href": "aplicacoes-ia.html#desafio-escolhido",
-    "title": "Aplicações de IA",
-    "section": "Desafio Escolhido",
-    "text": "Desafio Escolhido\nÁrea: gestão interna municipal.\nSuponho uma prefeitura que coordena programas de capacitação em diversas secretarias, com equipes descentralizadas e poucos profissionais para consolidar relatos. O caso dos 30 municípios é uma demonstração análoga desse problema.\n\n\n\n\n\n\n\nOportunidade\nBenefício e viabilidade\n\n\n\n\nMonitoramento inteligente\nExtrair obstáculos e evidências de relatos livres, reduzindo leitura repetitiva. Pode ser testado sem integração.\n\n\nDisseminação inteligente\nOrganizar práticas validadas e sugerir adaptações para outras equipes. Depende de conhecer contexto e evidências das práticas.\n\n\n\nEscolho monitoramento: informação já prevista no modelo de gestão, baixo custo de teste e possibilidade de revisar cada resultado. Não substitui a plataforma atual."
-  },
-  {
-    "objectID": "aplicacoes-ia.html#pilar-4---ia-ampliar-a-capacidade-humana",
-    "href": "aplicacoes-ia.html#pilar-4---ia-ampliar-a-capacidade-humana",
-    "title": "Aplicações de IA",
-    "section": "Pilar 4 - IA: ampliar a capacidade humana",
-    "text": "Pilar 4 - IA: ampliar a capacidade humana\nA inteligência artificial apoia o painel de gestão, não a atribuição de recompensas. O painel de engajamento utiliza indicadores e conquistas validadas, sem precisar de um LLM."
   }
 ]
