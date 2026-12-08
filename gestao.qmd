@@ -185,7 +185,9 @@ _Como **alternativa futura ao formulário**, avaliaria a possibilidade de recebe
 
 ### Painel de Gestão {#painel-gestao}
 
-Enquanto o painel de engajamento motiva as equipes, o painel de gestão reúne indicadores, relatos, metas e encaminhamentos para o facilitador e a coordenação autorizada. Informações ausentes geram verificação, não nota zero. São duas visões da mesma base, com permissões distintas, para evitar expor dificuldades internas.
+Enquanto o painel de engajamento motiva as equipes, o painel de gestão **reúne indicadores, relatos, metas e encaminhamentos** para o _Facilitador_ e a coordenação autorizada. 
+
+Os painéis são duas visões da mesma base, com permissões distintas, para evitar expor dificuldades internas.
 
 <div class="dashboard-example">
 <div class="dashboard-heading"><strong>Painel de gestão</strong><span>Acesso restrito proposto</span></div>
@@ -194,9 +196,12 @@ Enquanto o painel de engajamento motiva as equipes, o painel de gestão reúne i
 <p class="dashboard-note">Demonstração baseada nos quatro casos fictícios do enunciado; os outros 26 não têm dados disponíveis. O site público não implementa autenticação.</p>
 </div>
 
-### Decisão e ação {#decisao}
+### Decisão e Ação {#decisao}
 
-Com os dados centralizados, adotaria a **gestão por exceção**, inspirada no princípio do [PRINCE2](https://prince2.wiki/principles/manage-by-exception/): delegar dentro de limites pactuados e intervir diante de desvios. Ausência de ponto focal, queda de participação e atraso nas metas são alertas para diagnóstico humano.
+Com os dados centralizados, adotaria a **gestão por exceção**, inspirada no princípio do [PRINCE2](https://prince2.wiki/principles/manage-by-exception/), para a **tomada de decisão**:
+
+- **Dentro do esperado:** o ponto focal mantém a articulação local, as lideranças avançam nas capacitações e cumprem os prazos. O facilitador acompanha o progresso.
+- **Fora do esperado:** a participação cai, os prazos não são cumpridos ou o ponto focal não consegue garantir a articulação local. O facilitador intervém e, quando necessário, aciona a coordenação do programa.
 
 <div class="priority-grid">
 <div class="priority critical"><strong>1 · Dourado</strong><p>Restabelecer articulação: acionar a coordenação imediatamente, solicitar ponto focal interino e confirmar encontro.</p></div>
@@ -207,9 +212,11 @@ Com os dados centralizados, adotaria a **gestão por exceção**, inspirada no p
 
 Priorizo a continuidade institucional, depois os obstáculos ao engajamento e à multiplicação. Os demais 26 municípios seguem em revisão semanal e contato em rodízio.
 
-**Situação delicada — Aurora (questão 4).** Conversaria reservadamente, sem culpabilizar: “O que está tornando o programa difícil de encaixar na rotina?”. Pactuaria um passo viável, responsável e prazo; revisaria a evolução na semana seguinte. Escalaria impedimentos institucionais, riscos ou impasses à coordenação, levando evidências, tentativas, alternativas e o apoio necessário.
+### Condução de uma situação delicada (Questão 4)
 
-**Viabilidade nas 30 horas semanais.** Uma divisão inicial e flexível: 6h de monitoramento, 12h de intervenções, 6h de contatos e plantão, 3h de boas práticas e encontros quinzenais, 3h de coordenação e contingências.
+**Exemplo: Aurora.** Conversaria reservadamente com a equipe, sem culpabilizá-la, buscando compreender as causas da sobrecarga. Pactuaria uma ação viável, com responsável e prazo, e avaliaria a evolução na semana seguinte.
+
+O objetivo é recuperar o engajamento da equipe sem aumentar desnecessariamente sua carga de trabalho.
 
 ## 4. IA: ampliar a capacidade de análise {#ia}
 
