@@ -33,7 +33,8 @@ A inteligência artificial apoia o painel de gestão, não a atribuição de rec
 ```{mermaid}
 flowchart TD
  A[Plataforma existente: indicadores] --> C[Base centralizada]
- B[Relatos semanais dos embaixadores] --> C
+ B[Formulário semanal dos embaixadores] --> C
+ W[WhatsApp institucional: evolução futura] -.-> C
  C --> D[LLM interpreta apenas relatos]
  C --> E[Painel de gestão restrito]
  D --> E
@@ -44,6 +45,10 @@ flowchart TD
 
 O fluxo representa uma arquitetura proposta, não uma integração já implementada. As duas visualizações usam a mesma base, com permissões diferentes.
 
+### Evolução possível: relatos pelo WhatsApp
+
+Para reduzir a carga de trabalho dos embaixadores, avaliaria substituir ou complementar o formulário por relatos semanais via WhatsApp institucional, por texto ou áudio. Os áudios seriam transcritos e o LLM estruturaria os relatos para revisão pelo facilitador. A integração dependeria de autorização institucional, viabilidade técnica e proteção dos dados. O protótipo testa apenas a interpretação de textos, sem integrar o WhatsApp ou testar a transcrição de áudio.
+
 ::: {.callout-note}
 ## Precedente real
 O governo britânico desenvolveu o [Consult](https://www.gov.uk/algorithmic-transparency-records/dsit-consult) para identificar temas em respostas qualitativas a consultas públicas. Em uma [aplicação na Escócia](https://www.gov.uk/government/news/government-built-humphrey-ai-tool-reviews-responses-to-consultation-for-first-time-in-bid-to-save-millions), a ferramenta analisou mais de 2.000 respostas. É um precedente de viabilidade, não prova de eficácia do nosso protótipo.
@@ -51,7 +56,7 @@ O governo britânico desenvolveu o [Consult](https://www.gov.uk/algorithmic-tran
 
 ## Antes de testar com a prefeitura
 
-Conhecer processo atual, volume e formatos dos relatos, possibilidade de exportar dados, papéis e permissões, regras de proteção de dados, ferramentas autorizadas e tempo gasto na triagem manual. Definir categorias e critérios com servidores; não enviar dados pessoais ou sigilosos a ferramentas não autorizadas.
+Conhecer processo atual, volume e formatos dos relatos, possibilidade de exportar dados, papéis e permissões, regras de proteção de dados, ferramentas autorizadas e tempo gasto na triagem manual. Verificar também a disponibilidade de um canal institucional de WhatsApp e as condições para receber, transcrever e armazenar relatos, caso essa evolução seja adotada. Definir categorias e critérios com servidores; não enviar dados pessoais ou sigilosos a ferramentas não autorizadas.
 
 
 
