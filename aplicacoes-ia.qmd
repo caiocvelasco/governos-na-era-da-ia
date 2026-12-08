@@ -32,20 +32,21 @@ A inteligência artificial apoia o painel de gestão, não a atribuição de rec
 
 ## Fluxo proposto
 
-```{mermaid}
-flowchart TD
- A[Plataforma existente: indicadores] --> C[Base centralizada]
- B[Formulário semanal dos embaixadores] --> C
- W[WhatsApp institucional: evolução futura] -.-> C
- C --> D[LLM interpreta apenas relatos]
- C --> E[Painel de gestão restrito]
- D --> E
- E --> F[Facilitador valida e decide]
- C --> G[Indicadores e conquistas validadas]
- G --> H[Painel de engajamento compartilhado]
-```
+<div class="method-flow" aria-label="Fluxo proposto da aplicação de IA">
+<div class="method-node"><strong>Coleta de informações</strong><span>Plataforma existente (indicadores) + formulário semanal + WhatsApp institucional (evolução futura)</span></div>
+<div class="method-arrow" aria-hidden="true">↓</div>
+<div class="method-node"><strong>Base centralizada</strong><span>Reúne indicadores quantitativos e relatos qualitativos.</span></div>
+<div class="method-arrow" aria-hidden="true">↓</div>
+<div class="method-node" style="border:2px solid var(--accent)"><strong>Inteligência artificial</strong><span>O LLM interpreta apenas os relatos qualitativos; os indicadores seguem sem alteração.</span></div>
+<div class="method-arrow" aria-hidden="true">↓</div>
+<div class="method-node"><strong>Painel de gestão</strong><span>Indicadores e síntese dos relatos, com acesso restrito.</span></div>
+<div class="method-arrow" aria-hidden="true">↓</div>
+<div class="method-node"><strong>Validação e decisão humana</strong><span>O facilitador revisa os resultados e prioriza as ações.</span></div>
+<div class="method-arrow" aria-hidden="true">↓</div>
+<div class="method-node"><strong>Intervenção e acompanhamento</strong><span>Gestão por exceção, apoio às equipes e novo ciclo de monitoramento.</span></div>
+</div>
 
-O fluxo acima representa uma arquitetura proposta. As duas visualizações usam a mesma base, com permissões diferentes.
+O fluxo representa a aplicação de IA ao painel de gestão. O painel de engajamento continua utilizando a mesma base, mas não depende do LLM. Trata-se de uma arquitetura proposta, não de uma integração implementada.
 
 ### Evolução possível: relatos pelo WhatsApp
 
