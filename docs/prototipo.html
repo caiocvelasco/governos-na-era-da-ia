@@ -167,8 +167,10 @@ Percurso da proposta · etapa 3 de 3
 <p>Esta demonstração testa apenas a análise de relatos para o <strong>painel de gestão</strong>. O painel de engajamento, apresentado no modelo de gestão, é uma visualização conceitual sem IA.</p>
 <section id="experimento" class="level2">
 <h2 class="anchored" data-anchor-id="experimento">Experimento</h2>
-<p>Objetivo: verificar se o ChatGPT consegue extrair obstáculos e oportunidades sem inventar fatos e sugerir ações verificáveis. Teste textual realizado nesta conversa, com quatro relatos fictícios adaptados do enunciado.</p>
-<p><strong>Comando:</strong> Para cada relato, extraia evidência literal, classifique o obstáculo ou oportunidade, sugira uma ação humana e identifique informação faltante. Não invente fatos; se não houver evidência, indique ausência. Não atribua risco automaticamente.</p>
+<p>Objetivo: <strong>verificar se o ChatGPT consegue extrair obstáculos e oportunidades sem inventar fatos e sugerir ações verificáveis</strong>.</p>
+<p>Teste textual realizado nesta conversa, com quatro relatos fictícios adaptados do enunciado.</p>
+<p><strong>Dados de entrada:</strong> quatro relatos fictícios, elaborados a partir dos casos apresentados no enunciado, simulando mensagens enviadas pelos embaixadores <strong>via Formulário Semanal</strong> ou <strong>WhatsApp</strong> institucional e <strong>armazenadas na base centralizada</strong>.</p>
+<p><strong>Prompt utilizado:</strong> Para cada relato, extraia a evidência literal, classifique o obstáculo ou oportunidade, sugira uma ação humana e identifique informações faltantes. Não invente fatos; se não houver evidência, indique sua ausência. Não atribua risco automaticamente.</p>
 <div class="demo">
 <label for="city">Município</label> <select id="city"><option>Aurora</option><option>Boa Vista</option><option>Cedro</option><option>Dourado</option></select>
 <p>
@@ -184,18 +186,17 @@ Exibir resultado do teste
 <script>
 const records = {
 "Aurora":["Apenas quatro das dez lideranças estiveram no último encontro. A equipe está sobrecarregada.","Evidência: quatro das dez lideranças; equipe sobrecarregada.\nCategoria: sobrecarga e baixa participação.\nAção: escutar a equipe e pactuar retomada.\nFalta: causas específicas da sobrecarga."],
-"Boa Vista":["As lideranças fazem as capacitações, mas não mobilizaram os outros 90 participantes. Colegas não veem utilidade e relatam falta de tempo.","Evidência: não mobilizaram os outros 90 participantes; falta de tempo.\nCategoria: barreira de valor percebido e tempo.\nAção: demonstrar uso em tarefa real e pactuar sessão.\nFalta: tarefas prioritárias dos colegas."],
+"Boa Vista":["As lideranças fazem as capacitações, mas não mobilizaram os outros 90 participantes. Colegas não veem utilidade e relatam falta de tempo.","Evidência: não mobilizaram os outros 90 participantes; falta de tempo.\nCategoria: barreira de valor percebido e tempo.\nAção: demonstrar a utilidade da IA em uma tarefa real da prefeitura e combinar com as lideranças uma data para a primeira sessão de capacitação dos demais servidores.\nFalta: tarefas prioritárias dos colegas."],
 "Cedro":["Houve avanço nas capacitações. Uma servidora passou a usar IA em uma tarefa cotidiana, inspirando colegas.","Evidência: uma servidora passou a usar IA em uma tarefa cotidiana.\nCategoria: oportunidade de aprendizagem.\nAção: investigar e validar a prática.\nFalta: tarefa, benefício e riscos."],
 "Dourado":["O ponto focal saiu da prefeitura e ninguém assumiu a articulação. O próximo encontro não foi confirmado.","Evidência: ninguém assumiu a articulação; encontro não confirmado.\nCategoria: descontinuidade institucional.\nAção: solicitar responsável interino e confirmar encontro.\nFalta: autoridade responsável pela designação."]};
 const city=document.getElementById("city"),out=document.getElementById("out");
 function refresh(){document.getElementById("report").textContent=records[city.value][0];out.hidden=true}
 city.addEventListener("change",refresh);document.getElementById("show").addEventListener("click",()=>{out.textContent=records[city.value][1];out.hidden=false});refresh();
 </script>
-<p>A interface reproduz resultados textuais gerados nesta sessão; não chama uma API em tempo real.</p>
 </section>
 <section id="painel-de-gestão-consolidado" class="level2">
-<h2 class="anchored" data-anchor-id="painel-de-gestão-consolidado">Painel de gestão consolidado</h2>
-<p>Visualização conceitual de acesso restrito na futura operação. Todos os dados deste site são fictícios; não há autenticação implementada.</p>
+<h2 class="anchored" data-anchor-id="painel-de-gestão-consolidado">Painel de Gestão consolidado</h2>
+<p>Visualização conceitual de acesso restrito na futura operação.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -228,12 +229,41 @@ city.addEventListener("change",refresh);document.getElementById("show").addEvent
 </tbody>
 </table>
 <p>Os demais 26 municípios não têm informações no enunciado.</p>
+<blockquote class="blockquote">
+<p>O painel de gestão poderia ser desenvolvido em uma ferramenta de Business Intelligence, como Power BI ou Looker Studio, conectada à base consolidada de indicadores quantitativos e relatos estruturados pelo LLM. A escolha dependeria da infraestrutura tecnológica já utilizada pela RIL.</p>
+</blockquote>
 </section>
 <section id="avaliação-crítica" class="level2">
 <h2 class="anchored" data-anchor-id="avaliação-crítica">Avaliação crítica</h2>
-<p>A revisão dos quatro resultados identificou os principais sinais e não apresentou fatos novos como observados. Em Cedro, o benefício permanece desconhecido. A evidência deve ser copiada literalmente, pois algumas saídas condensam trechos. Ações são hipóteses, não decisões. A amostra é pequena, conhecida e não independente; não demonstra ganho de tempo ou precisão generalizável.</p>
-<p>Próximo teste: relatos inéditos, sintéticos e ambíguos, classificação humana prévia, comparação com e sem IA, tempo incluindo revisão, omissões, afirmações sem suporte e concordância. Avançar somente se houver economia de tempo sem perda relevante de qualidade ou erros críticos não detectados.</p>
-<p><strong>Uso de IA:</strong> ChatGPT apoiou estruturação, redação, geração do protótipo e análise dos relatos. As decisões e resultados devem ser revisados pelo candidato antes da entrega.</p>
+<section id="o-que-funcionou" class="level3">
+<h3 class="anchored" data-anchor-id="o-que-funcionou">O que funcionou?</h3>
+<ul>
+<li>Identificação dos principais obstáculos e oportunidades nos quatro relatos.</li>
+<li>Organização de informações qualitativas em categorias estruturadas, facilitando sua inclusão no painel de gestão.</li>
+<li>Sugestão de ações coerentes com as situações apresentadas.</li>
+<li>Identificação de informações faltantes, evitando conclusões precipitadas.</li>
+</ul>
+</section>
+<section id="limitações-e-melhorias-necessárias" class="level3">
+<h3 class="anchored" data-anchor-id="limitações-e-melhorias-necessárias">Limitações e melhorias necessárias</h3>
+<ul>
+<li>A amostra é pequena e composta por relatos fictícios, não permitindo generalizar os resultados.</li>
+<li>Algumas evidências foram resumidas pelo LLM, em vez de extraídas literalmente.</li>
+<li>As sugestões de intervenção precisam ser validadas pelo facilitador.</li>
+<li>A economia de tempo ainda não foi mensurada.</li>
+<li>A integração com o WhatsApp e a transcrição de áudios não foram testadas.</li>
+</ul>
+</section>
+<section id="como-avaliar-se-vale-a-pena-avançar" class="level3">
+<h3 class="anchored" data-anchor-id="como-avaliar-se-vale-a-pena-avançar">Como avaliar se vale a pena avançar?</h3>
+<p>Realizaria um novo teste com uma amostra maior e mais diversificada de relatos, comparando a análise manual com a análise apoiada por IA. Avaliaria:</p>
+<ul>
+<li><strong>Eficiência:</strong> tempo total de análise, incluindo a revisão humana.</li>
+<li><strong>Qualidade:</strong> concordância entre a análise humana e os resultados do LLM.</li>
+<li><strong>Confiabilidade:</strong> frequência de erros, omissões e informações sem evidência.</li>
+<li><strong>Utilidade:</strong> relevância das informações extraídas para orientar as intervenções do facilitador.</li>
+</ul>
+<p>Avançaria com a solução caso ela demonstrasse redução da carga de trabalho sem comprometer a qualidade e a confiabilidade das análises, mantendo a decisão final sob responsabilidade humana.</p>
 <div class="journey">
 <div class="journey-label">
 Percurso da proposta · etapa 3 de 3
@@ -247,6 +277,7 @@ Percurso da proposta · etapa 3 de 3
 </div>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->

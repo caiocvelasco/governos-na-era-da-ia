@@ -67,9 +67,6 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Procurar"
   }
 }</script>
-<script src="site_libs/quarto-diagram/mermaid.min.js"></script>
-<script src="site_libs/quarto-diagram/mermaid-init.js"></script>
-<link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 
 
 <link rel="stylesheet" href="styles.css">
@@ -190,28 +187,42 @@ Percurso da proposta · etapa 2 de 3
 </section>
 <section id="fluxo-proposto" class="level2">
 <h2 class="anchored" data-anchor-id="fluxo-proposto">Fluxo proposto</h2>
-<div class="cell" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class="figure"><p></p>
-<div>
-<pre class="mermaid mermaid-js">flowchart TD
- A[Plataforma existente: indicadores] --&gt; C[Base centralizada]
- B[Formulário semanal dos embaixadores] --&gt; C
- W[WhatsApp institucional: evolução futura] -.-&gt; C
- C --&gt; D[LLM interpreta apenas relatos]
- C --&gt; E[Painel de gestão restrito]
- D --&gt; E
- E --&gt; F[Facilitador valida e decide]
- C --&gt; G[Indicadores e conquistas validadas]
- G --&gt; H[Painel de engajamento compartilhado]
-</pre>
+<div class="method-flow" aria-label="Fluxo proposto da aplicação de IA">
+<div class="method-node">
+<strong>Coleta de informações</strong><span>Plataforma existente (indicadores) + formulário semanal + WhatsApp institucional (evolução futura)</span>
 </div>
-<p></p></figure><p></p>
+<div class="method-arrow" aria-hidden="true">
+↓
+</div>
+<div class="method-node">
+<strong>Base centralizada</strong><span>Reúne indicadores quantitativos e relatos qualitativos.</span>
+</div>
+<div class="method-arrow" aria-hidden="true">
+↓
+</div>
+<div class="method-node" style="border:2px solid var(--accent)">
+<strong>Inteligência artificial</strong><span>O LLM interpreta apenas os relatos qualitativos; os indicadores seguem sem alteração.</span>
+</div>
+<div class="method-arrow" aria-hidden="true">
+↓
+</div>
+<div class="method-node">
+<strong>Painel de gestão</strong><span>Indicadores e síntese dos relatos, com acesso restrito.</span>
+</div>
+<div class="method-arrow" aria-hidden="true">
+↓
+</div>
+<div class="method-node">
+<strong>Validação e decisão humana</strong><span>O facilitador revisa os resultados e prioriza as ações.</span>
+</div>
+<div class="method-arrow" aria-hidden="true">
+↓
+</div>
+<div class="method-node">
+<strong>Intervenção e acompanhamento</strong><span>Gestão por exceção, apoio às equipes e novo ciclo de monitoramento.</span>
 </div>
 </div>
-</div>
-<p>O fluxo acima representa uma arquitetura proposta. As duas visualizações usam a mesma base, com permissões diferentes.</p>
+<p>O fluxo representa a aplicação de IA ao painel de gestão. O painel de engajamento continua utilizando a mesma base, mas não depende do LLM. Trata-se de uma arquitetura proposta, não de uma integração implementada.</p>
 <section id="evolução-possível-relatos-pelo-whatsapp" class="level3">
 <h3 class="anchored" data-anchor-id="evolução-possível-relatos-pelo-whatsapp">Evolução possível: relatos pelo WhatsApp</h3>
 <p>Para reduzir a carga de trabalho dos embaixadores, avaliaria substituir ou complementar o formulário por relatos semanais via WhatsApp institucional, por texto ou áudio. Os áudios seriam convertidos em texto por um modelo de <em>Speech-to-Text</em> (como o <em>Whisper</em>), e um LLM interpretaria e estruturaria os relatos para revisão pelo facilitador.</p>

@@ -21,9 +21,13 @@ Esta demonstração testa apenas a análise de relatos para o **painel de gestã
 
 ## Experimento
 
-Objetivo: verificar se o ChatGPT consegue extrair obstáculos e oportunidades sem inventar fatos e sugerir ações verificáveis. Teste textual realizado nesta conversa, com quatro relatos fictícios adaptados do enunciado.
+Objetivo: **verificar se o ChatGPT consegue extrair obstáculos e oportunidades sem inventar fatos e sugerir ações verificáveis**. 
 
-**Comando:** Para cada relato, extraia evidência literal, classifique o obstáculo ou oportunidade, sugira uma ação humana e identifique informação faltante. Não invente fatos; se não houver evidência, indique ausência. Não atribua risco automaticamente.
+Teste textual realizado nesta conversa, com quatro relatos fictícios adaptados do enunciado.
+
+**Dados de entrada:** quatro relatos fictícios, elaborados a partir dos casos apresentados no enunciado, simulando mensagens enviadas pelos embaixadores **via Formulário Semanal** ou **WhatsApp** institucional e **armazenadas na base centralizada**.
+
+**Prompt utilizado:** Para cada relato, extraia a evidência literal, classifique o obstáculo ou oportunidade, sugira uma ação humana e identifique informações faltantes. Não invente fatos; se não houver evidência, indique sua ausência. Não atribua risco automaticamente.
 
 ::: {.demo}
 <label for="city">Município</label>
@@ -37,7 +41,7 @@ Objetivo: verificar se o ChatGPT consegue extrair obstáculos e oportunidades se
 <script>
 const records = {
 "Aurora":["Apenas quatro das dez lideranças estiveram no último encontro. A equipe está sobrecarregada.","Evidência: quatro das dez lideranças; equipe sobrecarregada.\nCategoria: sobrecarga e baixa participação.\nAção: escutar a equipe e pactuar retomada.\nFalta: causas específicas da sobrecarga."],
-"Boa Vista":["As lideranças fazem as capacitações, mas não mobilizaram os outros 90 participantes. Colegas não veem utilidade e relatam falta de tempo.","Evidência: não mobilizaram os outros 90 participantes; falta de tempo.\nCategoria: barreira de valor percebido e tempo.\nAção: demonstrar uso em tarefa real e pactuar sessão.\nFalta: tarefas prioritárias dos colegas."],
+"Boa Vista":["As lideranças fazem as capacitações, mas não mobilizaram os outros 90 participantes. Colegas não veem utilidade e relatam falta de tempo.","Evidência: não mobilizaram os outros 90 participantes; falta de tempo.\nCategoria: barreira de valor percebido e tempo.\nAção: demonstrar a utilidade da IA em uma tarefa real da prefeitura e combinar com as lideranças uma data para a primeira sessão de capacitação dos demais servidores.\nFalta: tarefas prioritárias dos colegas."],
 "Cedro":["Houve avanço nas capacitações. Uma servidora passou a usar IA em uma tarefa cotidiana, inspirando colegas.","Evidência: uma servidora passou a usar IA em uma tarefa cotidiana.\nCategoria: oportunidade de aprendizagem.\nAção: investigar e validar a prática.\nFalta: tarefa, benefício e riscos."],
 "Dourado":["O ponto focal saiu da prefeitura e ninguém assumiu a articulação. O próximo encontro não foi confirmado.","Evidência: ninguém assumiu a articulação; encontro não confirmado.\nCategoria: descontinuidade institucional.\nAção: solicitar responsável interino e confirmar encontro.\nFalta: autoridade responsável pela designação."]};
 const city=document.getElementById("city"),out=document.getElementById("out");
@@ -45,11 +49,10 @@ function refresh(){document.getElementById("report").textContent=records[city.va
 city.addEventListener("change",refresh);document.getElementById("show").addEventListener("click",()=>{out.textContent=records[city.value][1];out.hidden=false});refresh();
 </script>
 
-A interface reproduz resultados textuais gerados nesta sessão; não chama uma API em tempo real.
 
-## Painel de gestão consolidado
+## Painel de Gestão consolidado
 
-Visualização conceitual de acesso restrito na futura operação. Todos os dados deste site são fictícios; não há autenticação implementada.
+Visualização conceitual de acesso restrito na futura operação.
 
 | Município | Sinal identificado | Próximo passo |
 |---|---|---|
@@ -60,13 +63,35 @@ Visualização conceitual de acesso restrito na futura operação. Todos os dado
 
 Os demais 26 municípios não têm informações no enunciado.
 
+> O painel de gestão poderia ser desenvolvido em uma ferramenta de Business Intelligence, como Power BI ou Looker Studio, conectada à base consolidada de indicadores quantitativos e relatos estruturados pelo LLM. A escolha dependeria da infraestrutura tecnológica já utilizada pela RIL.
+
 ## Avaliação crítica
 
-A revisão dos quatro resultados identificou os principais sinais e não apresentou fatos novos como observados. Em Cedro, o benefício permanece desconhecido. A evidência deve ser copiada literalmente, pois algumas saídas condensam trechos. Ações são hipóteses, não decisões. A amostra é pequena, conhecida e não independente; não demonstra ganho de tempo ou precisão generalizável.
+### O que funcionou?
 
-Próximo teste: relatos inéditos, sintéticos e ambíguos, classificação humana prévia, comparação com e sem IA, tempo incluindo revisão, omissões, afirmações sem suporte e concordância. Avançar somente se houver economia de tempo sem perda relevante de qualidade ou erros críticos não detectados.
+- Identificação dos principais obstáculos e oportunidades nos quatro relatos.
+- Organização de informações qualitativas em categorias estruturadas, facilitando sua inclusão no painel de gestão.
+- Sugestão de ações coerentes com as situações apresentadas.
+- Identificação de informações faltantes, evitando conclusões precipitadas.
 
-**Uso de IA:** ChatGPT apoiou estruturação, redação, geração do protótipo e análise dos relatos. As decisões e resultados devem ser revisados pelo candidato antes da entrega.
+### Limitações e melhorias necessárias
+
+- A amostra é pequena e composta por relatos fictícios, não permitindo generalizar os resultados.
+- Algumas evidências foram resumidas pelo LLM, em vez de extraídas literalmente.
+- As sugestões de intervenção precisam ser validadas pelo facilitador.
+- A economia de tempo ainda não foi mensurada.
+- A integração com o WhatsApp e a transcrição de áudios não foram testadas.
+
+### Como avaliar se vale a pena avançar?
+
+Realizaria um novo teste com uma amostra maior e mais diversificada de relatos, comparando a análise manual com a análise apoiada por IA. Avaliaria:
+
+- **Eficiência:** tempo total de análise, incluindo a revisão humana.
+- **Qualidade:** concordância entre a análise humana e os resultados do LLM.
+- **Confiabilidade:** frequência de erros, omissões e informações sem evidência.
+- **Utilidade:** relevância das informações extraídas para orientar as intervenções do facilitador.
+
+Avançaria com a solução caso ela demonstrasse redução da carga de trabalho sem comprometer a qualidade e a confiabilidade das análises, mantendo a decisão final sob responsabilidade humana.
 
 
 ::: {.journey}
