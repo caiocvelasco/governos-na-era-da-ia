@@ -156,9 +156,10 @@ Percurso da proposta · etapa 2 de 3
 <div class="eyebrow">
 <p>PARTE 2 · INTELIGÊNCIA ARTIFICIAL RESPONSÁVEL</p>
 </div>
-<section id="problema-concreto" class="level2">
-<h2 class="anchored" data-anchor-id="problema-concreto">Problema concreto</h2>
-<p>Área: gestão interna municipal. Suponho uma prefeitura que coordena programas de capacitação em diversas secretarias, com equipes descentralizadas e poucos profissionais para consolidar relatos. O caso dos 30 municípios é uma demonstração análoga desse problema.</p>
+<section id="desafio-escolhido" class="level2">
+<h2 class="anchored" data-anchor-id="desafio-escolhido">Desafio Escolhido</h2>
+<p>Área: <strong>gestão interna municipal.</strong></p>
+<p>Suponho uma prefeitura que coordena programas de capacitação em diversas secretarias, com equipes descentralizadas e poucos profissionais para consolidar relatos. O caso dos 30 municípios é uma demonstração análoga desse problema.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -183,8 +184,8 @@ Percurso da proposta · etapa 2 de 3
 </table>
 <p>Escolho monitoramento: informação já prevista no modelo de gestão, baixo custo de teste e possibilidade de revisar cada resultado. Não substitui a plataforma atual.</p>
 </section>
-<section id="pilar-4-ia-ampliar-a-capacidade-humana" class="level2">
-<h2 class="anchored" data-anchor-id="pilar-4-ia-ampliar-a-capacidade-humana">Pilar 4 — IA: ampliar a capacidade humana</h2>
+<section id="pilar-4---ia-ampliar-a-capacidade-humana" class="level2">
+<h2 class="anchored" data-anchor-id="pilar-4---ia-ampliar-a-capacidade-humana">Pilar 4 - IA: ampliar a capacidade humana</h2>
 <p>A inteligência artificial apoia o painel de gestão, não a atribuição de recompensas. O painel de engajamento utiliza indicadores e conquistas validadas, sem precisar de um LLM.</p>
 </section>
 <section id="fluxo-proposto" class="level2">
@@ -210,10 +211,11 @@ Percurso da proposta · etapa 2 de 3
 </div>
 </div>
 </div>
-<p>O fluxo representa uma arquitetura proposta, não uma integração já implementada. As duas visualizações usam a mesma base, com permissões diferentes.</p>
+<p>O fluxo acima representa uma arquitetura proposta. As duas visualizações usam a mesma base, com permissões diferentes.</p>
 <section id="evolução-possível-relatos-pelo-whatsapp" class="level3">
 <h3 class="anchored" data-anchor-id="evolução-possível-relatos-pelo-whatsapp">Evolução possível: relatos pelo WhatsApp</h3>
-<p>Para reduzir a carga de trabalho dos embaixadores, avaliaria substituir ou complementar o formulário por relatos semanais via WhatsApp institucional, por texto ou áudio. Os áudios seriam transcritos e o LLM estruturaria os relatos para revisão pelo facilitador. A integração dependeria de autorização institucional, viabilidade técnica e proteção dos dados. O protótipo testa apenas a interpretação de textos, sem integrar o WhatsApp ou testar a transcrição de áudio.</p>
+<p>Para reduzir a carga de trabalho dos embaixadores, avaliaria substituir ou complementar o formulário por relatos semanais via WhatsApp institucional, por texto ou áudio. Os áudios seriam convertidos em texto por um modelo de <em>Speech-to-Text</em> (como o <em>Whisper</em>), e um LLM interpretaria e estruturaria os relatos para revisão pelo facilitador.</p>
+<p>A integração dependeria de autorização institucional, viabilidade técnica e proteção dos dados. O protótipo testa apenas a interpretação de textos, sem implementar a integração com o WhatsApp ou a transcrição de áudio.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">

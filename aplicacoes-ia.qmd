@@ -13,9 +13,11 @@ title: "Aplicações de IA"
 PARTE 2 · INTELIGÊNCIA ARTIFICIAL RESPONSÁVEL
 :::
 
-## Problema concreto
+## Desafio Escolhido
 
-Área: gestão interna municipal. Suponho uma prefeitura que coordena programas de capacitação em diversas secretarias, com equipes descentralizadas e poucos profissionais para consolidar relatos. O caso dos 30 municípios é uma demonstração análoga desse problema.
+Área: **gestão interna municipal.** 
+
+Suponho uma prefeitura que coordena programas de capacitação em diversas secretarias, com equipes descentralizadas e poucos profissionais para consolidar relatos. O caso dos 30 municípios é uma demonstração análoga desse problema.
 
 | Oportunidade | Benefício e viabilidade |
 |---|---|
@@ -24,7 +26,7 @@ PARTE 2 · INTELIGÊNCIA ARTIFICIAL RESPONSÁVEL
 
 Escolho monitoramento: informação já prevista no modelo de gestão, baixo custo de teste e possibilidade de revisar cada resultado. Não substitui a plataforma atual.
 
-## Pilar 4 — IA: ampliar a capacidade humana
+## Pilar 4 - IA: ampliar a capacidade humana
 
 A inteligência artificial apoia o painel de gestão, não a atribuição de recompensas. O painel de engajamento utiliza indicadores e conquistas validadas, sem precisar de um LLM.
 
@@ -43,11 +45,13 @@ flowchart TD
  G --> H[Painel de engajamento compartilhado]
 ```
 
-O fluxo representa uma arquitetura proposta, não uma integração já implementada. As duas visualizações usam a mesma base, com permissões diferentes.
+O fluxo acima representa uma arquitetura proposta. As duas visualizações usam a mesma base, com permissões diferentes.
 
 ### Evolução possível: relatos pelo WhatsApp
 
-Para reduzir a carga de trabalho dos embaixadores, avaliaria substituir ou complementar o formulário por relatos semanais via WhatsApp institucional, por texto ou áudio. Os áudios seriam transcritos e o LLM estruturaria os relatos para revisão pelo facilitador. A integração dependeria de autorização institucional, viabilidade técnica e proteção dos dados. O protótipo testa apenas a interpretação de textos, sem integrar o WhatsApp ou testar a transcrição de áudio.
+Para reduzir a carga de trabalho dos embaixadores, avaliaria substituir ou complementar o formulário por relatos semanais via WhatsApp institucional, por texto ou áudio. Os áudios seriam convertidos em texto por um modelo de _Speech-to-Text_ (como o _Whisper_), e um LLM interpretaria e estruturaria os relatos para revisão pelo facilitador.
+
+A integração dependeria de autorização institucional, viabilidade técnica e proteção dos dados. O protótipo testa apenas a interpretação de textos, sem implementar a integração com o WhatsApp ou a transcrição de áudio.
 
 ::: {.callout-note}
 ## Precedente real
@@ -56,9 +60,11 @@ O governo britânico desenvolveu o [Consult](https://www.gov.uk/algorithmic-tran
 
 ## Antes de testar com a prefeitura
 
-Conhecer processo atual, volume e formatos dos relatos, possibilidade de exportar dados, papéis e permissões, regras de proteção de dados, ferramentas autorizadas e tempo gasto na triagem manual. Verificar também a disponibilidade de um canal institucional de WhatsApp e as condições para receber, transcrever e armazenar relatos, caso essa evolução seja adotada. Definir categorias e critérios com servidores; não enviar dados pessoais ou sigilosos a ferramentas não autorizadas.
+Conhecer processo atual, volume e formatos dos relatos, possibilidade de exportar dados, papéis e permissões, regras de proteção de dados, ferramentas autorizadas e tempo gasto na triagem manual. 
 
+Verificar também a disponibilidade de um canal institucional de WhatsApp e as condições para receber, transcrever e armazenar relatos, caso essa evolução seja adotada.
 
+Definir categorias e critérios com servidores; não enviar dados pessoais ou sigilosos a ferramentas não autorizadas.
 
 ::: {.journey}
 <div class="journey-label">Percurso da proposta · etapa 2 de 3</div>

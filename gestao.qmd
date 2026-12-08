@@ -212,11 +212,18 @@ Com os dados centralizados, adotaria a **gestão por exceção**, inspirada no p
 
 Priorizo a continuidade institucional, depois os obstáculos ao engajamento e à multiplicação. Os demais 26 municípios seguem em revisão semanal e contato em rodízio.
 
-### Condução de uma situação delicada (Questão 4)
+### Condução de uma situação delicada (Aurora)
 
-**Exemplo: Aurora.** Conversaria reservadamente com a equipe, sem culpabilizá-la, buscando compreender as causas da sobrecarga. Pactuaria uma ação viável, com responsável e prazo, e avaliaria a evolução na semana seguinte.
+**Exemplo: Aurora.** A queda de participação (apenas quatro das dez lideranças presentes no último encontro) e o relato de sobrecarga indicam a necessidade de compreender as dificuldades da equipe antes de propor soluções.
 
-O objetivo é recuperar o engajamento da equipe sem aumentar desnecessariamente sua carga de trabalho.
+Conduziria a situação em quatro etapas:
+
+- **Escuta ativa:** conversaria reservadamente com o ponto focal e as lideranças, sem culpabilizá-los, buscando compreender as causas da sobrecarga e da perda de engajamento.
+- **Construção conjunta:** buscaria identificar tarefas cotidianas nas quais a IA poderia reduzir a carga de trabalho, demonstrando que o programa pode ser parte da solução, e não apenas mais uma demanda.
+- **Plano de retomada:** pactuaria com a equipe metas realistas, responsáveis e prazos, ajustando o ritmo das atividades sem perder de vista os objetivos do programa.
+- **Acompanhamento:** verificaria a evolução na semana seguinte, oferecendo apoio e ajustando a estratégia conforme necessário.
+
+O resultado esperado é recuperar gradualmente a participação nas capacitações, reconstruir a confiança da equipe e fortalecer a percepção de utilidade do programa, sem aumentar desnecessariamente sua carga de trabalho.
 
 ## 4. IA: ampliar a capacidade de análise {#ia}
 
