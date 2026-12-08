@@ -13,10 +13,13 @@ toc-title: "Percurso da metodologia"
 :::
 
 ::: {.eyebrow}
-PARTE 1 · MODELO DE GESTÃO
+PARTE 1 · MODELO DE GESTÃO E ENGAJAMENTO
 :::
 
-O programa acompanha 30 municípios em uma jornada de 30 horas semanais. Em cada prefeitura, dez lideranças participam das capacitações e cada uma capacita outras nove pessoas. São 3.000 participantes ao todo.
+O _Facilitador_ do programa acompanha **30 municípios** em uma jornada de **30 horas semanais**.
+Em cada prefeitura, **10 lideranças** participam das capacitações e cada uma capacita outras **9 pessoas**. 
+
+São **3.000 participantes** ao todo.
 
 <div class="program-flow" role="img" aria-label="Coordenação apoia o facilitador, que acompanha 30 municípios. Em cada município, dez lideranças capacitam outros 90 participantes.">
 <div class="program-node">Coordenação do programa</div>
@@ -35,7 +38,7 @@ O programa acompanha 30 municípios em uma jornada de 30 horas semanais. Em cada
 
 
 
-Para manter a proximidade nessa escala, proponho quatro pilares:
+Para garantir o **acompanhamento** e o **engajamento** das equipes municipais nessa escala, proponho uma metodologia baseada em **quatro pilares**:
 
 <div class="pillar-grid compact-pillars">
 <div class="pillar"><a href="#pessoas"><span class="pillar-num">01</span><strong>Pessoas</strong><span>Descentralizar a execução.</span></a></div>
@@ -49,9 +52,9 @@ Para manter a proximidade nessa escala, proponho quatro pilares:
 <div class="method-flow" aria-label="Sequência de apresentação da metodologia">
 <a class="method-node" href="#pessoas"><strong>Pessoas</strong><span>Embaixadores e encontros</span></a><div class="method-arrow" aria-hidden="true">↓</div>
 <a class="method-node" href="#incentivos"><strong>Incentivos</strong><span>Metas, reconhecimento e gamificação</span></a><div class="method-arrow" aria-hidden="true">↓</div>
-<a class="method-node" href="#engajamento"><strong>Painel de engajamento</strong><span>Progresso e conquistas compartilhadas</span></a><div class="method-arrow" aria-hidden="true">↓</div>
+<a class="method-node" href="#engajamento"><strong>Painel de Engajamento</strong><span>Progresso e conquistas compartilhadas</span></a><div class="method-arrow" aria-hidden="true">↓</div>
 <a class="method-node" href="#gestao"><strong>Centralização</strong><span>Plataforma existente + formulário semanal</span></a><div class="method-arrow" aria-hidden="true">↓</div>
-<a class="method-node" href="#painel-gestao"><strong>Painel de gestão</strong><span>Indicadores e relatos para uso restrito</span></a><div class="method-arrow" aria-hidden="true">↓</div>
+<a class="method-node" href="#painel-gestao"><strong>Painel de Gestão</strong><span>Indicadores e relatos para uso restrito</span></a><div class="method-arrow" aria-hidden="true">↓</div>
 <a class="method-node" href="#decisao"><strong>Decisão e ação</strong><span>Gestão por exceção, intervenção e acompanhamento</span></a><div class="method-arrow" aria-hidden="true">↓</div>
 <a class="method-node" href="#ia"><strong>IA como apoio</strong><span>Estruturar relatos antes da decisão humana</span></a>
 </div>
@@ -64,9 +67,16 @@ A sequência apresenta a metodologia, não uma cadeia técnica de dados. Os dois
 QUESTÃO 1 · ACOMPANHAMENTO
 :::
 
-Convidaria uma das dez lideranças de cada município para atuar voluntariamente como **embaixador**, considerando iniciativa, confiança dos colegas e disponibilidade. O embaixador aproxima a capacitação da realidade local, identifica dificuldades e compartilha experiências. O ponto focal mantém a articulação institucional; todas as dez lideranças continuam responsáveis pela multiplicação.
+_A figura do Embaixador(a)._
 
-A rede precisa de encontros recorrentes para funcionar. Assim, manteria uma rotina leve, integrada ao calendário existente:
+Convidaria uma das dez lideranças de cada município para atuar voluntariamente como **embaixador**, considerando iniciativa, confiança dos colegas e disponibilidade.
+
+O embaixador aproxima a capacitação da realidade local, identifica dificuldades e compartilha experiências. 
+
+- O **ponto focal** mantém a articulação institucional;
+- Todas as dez lideranças continuam responsáveis pela **multiplicação** do conhecimento adquirido nas capacitações.
+
+Para manter a rede de embaixadores **ativa**, precisamos de **encontros recorrentes** coordenados pelo _Facilitador_. Assim, manteriamos **uma rotina leve**, integrada ao calendário de capacitações existente:
 
 | Encontro | Frequência | Finalidade |
 |---|---|---|
@@ -83,13 +93,37 @@ Referências: [Agentes multiplicadores da Enap](https://suap.enap.gov.br/vitrine
 QUESTÕES 3 E 5 · BOAS PRÁTICAS E GAMIFICAÇÃO
 :::
 
-Para estimular a participação, pactuaria metas e desafios quinzenais adequados à realidade de cada equipe. Reconheceria evolução, multiplicação, aplicações práticas e colaboração nos encontros e em um painel compartilhado, sem ranking punitivo. A gamificação é inspirada na [meta-análise de Sailer e Homner (2020)](https://doi.org/10.1007/s10648-019-09498-w).
+### Estratégia de gamificação
+
+Para estimular a participação nas capacitações, a conclusão das atividades dentro dos prazos e a disseminação do conhecimento aos demais servidores, proponho uma estratégia de **gamificação cooperativa**:
+
+- **Metas quinzenais:** estabelecer objetivos e prazos adequados à realidade de cada município.
+- **Barras de progresso:** permitir que as equipes acompanhem visualmente o cumprimento das suas metas.
+- **Desafios práticos:** estimular a aplicação dos conhecimentos adquiridos em tarefas reais da prefeitura.
+- **Reconhecimento de conquistas:** destacar equipes que cumprem metas, superam dificuldades ou compartilham boas práticas.
+- **Colaboração:** valorizar municípios que ajudam outras equipes, evitando rankings competitivos.
+
+Esses mecanismos seriam operacionalizados por meio do **Painel de Engajamento** e dos **encontros quinzenais** da comunidade de embaixadores.
+
+A proposta de gamificação se inspira em [Sailer e Homner (2020)](https://doi.org/10.1007/s10648-019-09498-w), cuja meta-análise identifica efeitos positivos da gamificação sobre a aprendizagem e a motivação, destacando o **potencial da combinação entre competição construtiva e colaboração**.
+
+### Disseminando boas práticas
 
 **Exemplo: Cedro.** Investigaria com a servidora a tarefa, a ferramenta, os benefícios e os riscos da experiência relatada. Se validada, convidaria a equipe para apresentá-la na comunidade de embaixadores e compartilhar um roteiro adaptável aos demais municípios.
 
-### Painel de engajamento {#engajamento}
+O objetivo é **transformar experiências locais bem-sucedidas em oportunidades de aprendizagem coletiva**, estimulando a aplicação prática da IA e o engajamento das demais equipes.
 
-O painel dá visibilidade a experiências como a de Cedro, acompanha os desafios e reconhece conquistas.
+### Painel de Engajamento {#engajamento}
+
+O painel visa **operacionalizar a estratégia de gamificação**, servindo para:
+
+- Acompanhar o cumprimento de metas e prazos.
+- Visualizar o progresso nas capacitações.
+- Divulgar desafios quinzenais.
+- Reconhecer conquistas e boas práticas (caso _Cedro_).
+- Estimular a colaboração entre municípios.
+
+ Uma das consequência do uso do painel é **dar visibilidade a experiências como a de Cedro**.
 
 <div class="dashboard-example">
 <div class="dashboard-heading"><strong>Painel de engajamento</strong><span>Compartilhado com as equipes</span></div>
@@ -102,7 +136,18 @@ O painel dá visibilidade a experiências como a de Cedro, acompanha os desafios
 <p class="dashboard-note">Indicadores inteiramente fictícios para ilustrar a proposta. Sem exposição de dificuldades individuais ou ranking público.</p>
 </div>
 
-**Avaliação:** acompanhar participação, conclusão, metas, alcance da multiplicação e qualidade, considerando o contexto e a carga de trabalho. Se viável, introduzir os incentivos em fases; uma comparação simples antes/depois não demonstra causalidade.
+### Avaliação da estratégia de gamificação
+
+Para avaliar sua efetividade, acompanharia:
+
+- Taxa de participação nas capacitações.
+- Taxa de conclusão dentro dos prazos.
+- Percentual de metas quinzenais cumpridas.
+- Número de servidores capacitados pelas lideranças.
+
+Se viável, implementaria a gamificação em fases, permitindo comparar equipes com e sem os incentivos e avaliar melhor seus efeitos.
+
+_Esses indicadores seriam acompanhados no **Painel de Gestão**, apresentado no próximo pilar, utilizando dados da plataforma existente e registros complementares das equipes municipais._
 
 ## 3. Gestão {#gestao}
 
@@ -112,10 +157,12 @@ QUESTÕES 1 E 2 · MONITORAMENTO E PRIORIZAÇÃO
 
 Para acompanhar a execução descentralizada, reuniria duas fontes em uma base única:
 
-- **Plataforma existente:** avanço e conclusão das capacitações; presença e multiplicação, se disponíveis.
+- **Plataforma existente:** avanço e conclusão das capacitações; presença nos encontros e número de servidores capacitados pelas lideranças, etc.
 - **Formulário semanal proposto:** relato do embaixador sobre andamento, dificuldades, experiências e apoio necessário (cerca de três minutos).
 
-Utilizaria a própria plataforma, caso comporte o formulário, ou uma ferramenta institucional autorizada. Os dois painéis são propostas complementares, não funcionalidades confirmadas da plataforma atual.
+Utilizaria a própria plataforma, caso comporte a funcionalidade de formulários, ou uma ferramenta institucional autorizada, como _Microsoft Forms_ ou _Google Forms_.
+
+_Como **alternativa futura ao formulário**, avaliaria a possibilidade de receber os relatos por texto ou áudio via **WhatsApp** institucional, reduzindo a carga de trabalho dos embaixadores._
 
 <details class="form-details"><summary>Ver exemplo do formulário semanal</summary>
 
@@ -136,7 +183,7 @@ Utilizaria a própria plataforma, caso comporte o formulário, ou uma ferramenta
 
 </details>
 
-### Painel de gestão {#painel-gestao}
+### Painel de Gestão {#painel-gestao}
 
 Enquanto o painel de engajamento motiva as equipes, o painel de gestão reúne indicadores, relatos, metas e encaminhamentos para o facilitador e a coordenação autorizada. Informações ausentes geram verificação, não nota zero. São duas visões da mesma base, com permissões distintas, para evitar expor dificuldades internas.
 

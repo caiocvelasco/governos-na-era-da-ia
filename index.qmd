@@ -3,7 +3,7 @@ title: "Governos na Era da IA"
 subtitle: "Uma metodologia para mobilizar pessoas e acompanhar programas municipais em escala"
 ---
 ::: {.eyebrow}
-ESTUDO DE CASO INDEPENDENTE · CAIO VELASCO
+ESTUDO DE CASO · CAIO VELASCO
 :::
 
 ::: {.hero}
@@ -11,7 +11,7 @@ ESTUDO DE CASO INDEPENDENTE · CAIO VELASCO
 :::
 
 ::: {.hero-solution}
-Uma proposta que combina liderança local, incentivos, gestão por exceção e IA responsável.
+Uma proposta que combina **liderança local**, **incentivos**, **gestão por exceção** e **IA responsável**.
 :::
 
 ::: {.metric-grid}
