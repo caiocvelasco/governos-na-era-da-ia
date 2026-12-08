@@ -196,7 +196,8 @@ Percurso da proposta · etapa 2 de 3
 <div>
 <pre class="mermaid mermaid-js">flowchart TD
  A[Plataforma existente: indicadores] --&gt; C[Base centralizada]
- B[Relatos semanais dos embaixadores] --&gt; C
+ B[Formulário semanal dos embaixadores] --&gt; C
+ W[WhatsApp institucional: evolução futura] -.-&gt; C
  C --&gt; D[LLM interpreta apenas relatos]
  C --&gt; E[Painel de gestão restrito]
  D --&gt; E
@@ -210,6 +211,9 @@ Percurso da proposta · etapa 2 de 3
 </div>
 </div>
 <p>O fluxo representa uma arquitetura proposta, não uma integração já implementada. As duas visualizações usam a mesma base, com permissões diferentes.</p>
+<section id="evolução-possível-relatos-pelo-whatsapp" class="level3">
+<h3 class="anchored" data-anchor-id="evolução-possível-relatos-pelo-whatsapp">Evolução possível: relatos pelo WhatsApp</h3>
+<p>Para reduzir a carga de trabalho dos embaixadores, avaliaria substituir ou complementar o formulário por relatos semanais via WhatsApp institucional, por texto ou áudio. Os áudios seriam transcritos e o LLM estruturaria os relatos para revisão pelo facilitador. A integração dependeria de autorização institucional, viabilidade técnica e proteção dos dados. O protótipo testa apenas a interpretação de textos, sem integrar o WhatsApp ou testar a transcrição de áudio.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -224,9 +228,10 @@ Precedente real
 </div>
 </div>
 </section>
+</section>
 <section id="antes-de-testar-com-a-prefeitura" class="level2">
 <h2 class="anchored" data-anchor-id="antes-de-testar-com-a-prefeitura">Antes de testar com a prefeitura</h2>
-<p>Conhecer processo atual, volume e formatos dos relatos, possibilidade de exportar dados, papéis e permissões, regras de proteção de dados, ferramentas autorizadas e tempo gasto na triagem manual. Definir categorias e critérios com servidores; não enviar dados pessoais ou sigilosos a ferramentas não autorizadas.</p>
+<p>Conhecer processo atual, volume e formatos dos relatos, possibilidade de exportar dados, papéis e permissões, regras de proteção de dados, ferramentas autorizadas e tempo gasto na triagem manual. Verificar também a disponibilidade de um canal institucional de WhatsApp e as condições para receber, transcrever e armazenar relatos, caso essa evolução seja adotada. Definir categorias e critérios com servidores; não enviar dados pessoais ou sigilosos a ferramentas não autorizadas.</p>
 <div class="journey">
 <div class="journey-label">
 Percurso da proposta · etapa 2 de 3
